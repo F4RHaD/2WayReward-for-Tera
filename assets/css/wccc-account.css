@@ -1,0 +1,145 @@
+/* Customer Club - "Introduce friends" account page. Loaded only on that page. */
+
+.wccc-club {
+	box-sizing: border-box;
+	margin: 0 0 2em;
+}
+
+.wccc-club *,
+.wccc-club *::before,
+.wccc-club *::after {
+	box-sizing: inherit;
+}
+
+.wccc-box {
+	background: #fafafa;
+	border: 1px solid #e2e2e2;
+	border-radius: 8px;
+	padding: 16px;
+	margin: 0 0 16px;
+}
+
+.wccc-box h2 {
+	margin: 0 0 8px;
+	font-size: 1.25em;
+}
+
+.wccc-help {
+	margin: 0 0 8px;
+	line-height: 1.9;
+}
+
+/* The "entered once, never editable" warning above the referrer form. */
+.wccc-once-warning {
+	padding: 8px 12px;
+	border: 1px solid #f0c040;
+	border-radius: 6px;
+	background: #fff8e6;
+}
+
+/* The notice shown instead of the link before the first purchase. */
+.wccc-club .wccc-gated {
+	margin: 0;
+}
+
+.wccc-link-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.wccc-link-input {
+	flex: 1 1 220px;
+	min-width: 0;
+	max-width: 100%;
+	direction: ltr;
+	text-align: left;
+	padding: 8px 10px;
+	border: 1px solid #a7a7a7;
+	border-radius: 4px;
+	font-size: 14px;
+	background: #fff;
+	color: #222;
+}
+
+.wccc-feedback {
+	min-height: 1.2em;
+	margin: 8px 0 0;
+	font-weight: 600;
+}
+
+.wccc-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px;
+	margin: 0 0 16px;
+}
+
+.wccc-stat {
+	background: #fff;
+	border: 1px solid #e2e2e2;
+	border-radius: 8px;
+	padding: 14px;
+	text-align: center;
+}
+
+.wccc-stat-number {
+	display: block;
+	font-size: 1.4em;
+	font-weight: 700;
+}
+
+.wccc-stat-label {
+	display: block;
+	margin-top: 4px;
+}
+
+.wccc-table-wrap {
+	overflow-x: auto;
+}
+
+.wccc-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 0;
+}
+
+.wccc-table th,
+.wccc-table td {
+	padding: 8px 6px;
+	border-bottom: 1px solid #ececec;
+	text-align: right;
+	white-space: nowrap;
+}
+
+.wccc-table th {
+	font-weight: 600;
+}
+
+/* Phones: the table becomes stacked rows with their own labels. */
+@media ( max-width: 480px ) {
+	.wccc-table thead {
+		display: none;
+	}
+
+	.wccc-table tr {
+		display: block;
+		border-bottom: 1px solid #dddddd;
+		padding: 8px 0;
+	}
+
+	.wccc-table td {
+		display: flex;
+		justify-content: space-between;
+		gap: 12px;
+		border: 0;
+		white-space: normal;
+	}
+
+	.wccc-table td::before {
+		content: attr(data-label);
+		font-weight: 600;
+		color: #555;
+	}
+}

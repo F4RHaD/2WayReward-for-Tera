@@ -1,0 +1,14 @@
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# No secrets ever
+.env
+*.pem
+*.key
+*-token*.txt

@@ -1,0 +1,378 @@
+/* Customer Club - admin page. Loaded only on the plugin's own admin page. */
+
+.wccc-wrap .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
+
+.wccc-wrap h2.wccc-h2 {
+	margin: 24px 0 12px;
+}
+
+.wccc-notice ul.wccc-list {
+	list-style: disc;
+	margin: 4px 0 0;
+	padding-inline-start: 20px;
+}
+
+.wccc-notice ul.wccc-list li {
+	margin: 2px 0;
+}
+
+/* Status cards and numbers of the dashboard */
+.wccc-cards {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	margin: 0 0 16px;
+}
+
+.wccc-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-inline-start: 4px solid #d63638;
+	border-radius: 2px;
+	margin: 0;
+	padding: 10px 12px;
+}
+
+.wccc-card-ok {
+	border-inline-start-color: #00a32a;
+}
+
+.wccc-card-warn {
+	border-inline-start-color: #dba617;
+}
+
+.wccc-card-bad {
+	border-inline-start-color: #d63638;
+}
+
+.wccc-card-title {
+	align-items: center;
+	display: flex;
+	font-size: 14px;
+	font-weight: 600;
+	gap: 6px;
+	margin: 0 0 6px;
+}
+
+.wccc-card-text {
+	color: #50575e;
+	margin: 0;
+}
+
+.wccc-badge {
+	background: #d63638;
+	border-radius: 10px;
+	color: #fff;
+	display: inline-block;
+	font-size: 12px;
+	height: 20px;
+	line-height: 20px;
+	min-width: 20px;
+	text-align: center;
+}
+
+.wccc-badge-ok {
+	background: #00a32a;
+}
+
+.wccc-badge-warn {
+	background: #dba617;
+}
+
+.wccc-badge-bad {
+	background: #d63638;
+}
+
+.wccc-number {
+	background: #f6f7f7;
+	border: 1px solid #c3c4c7;
+	padding: 12px 14px;
+}
+
+.wccc-number b {
+	display: block;
+	font-size: 22px;
+	line-height: 1.3;
+}
+
+.wccc-number span {
+	color: #50575e;
+	display: block;
+	font-size: 13px;
+}
+
+/* Each SMS text is shown as its own card, four cards share the page width. */
+.wccc-wrap .form-table tr:has( .wccc-template ) {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	display: block;
+	margin: 0;
+	padding: 12px 16px;
+}
+
+/* The settings section of the four wallet texts: rows sit side by side in a
+ * responsive grid. WordPress prints no tbody tag, but the browser inserts one
+ * while parsing, so the grid sits on that implicit tbody.
+ * Browsers without :has (Firefox < 121) keep the old single-column layout. */
+.wccc-wrap .form-table:has( tr .wccc-template ) {
+	display: block;
+	margin-bottom: 0;
+}
+
+.wccc-wrap .form-table:has( tr .wccc-template ) tbody {
+	display: grid;
+	gap: 16px;
+	/* Four cards in a balanced 2x2 arrangement instead of one long column. */
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.wccc-wrap .form-table:has( tr .wccc-template ) tr {
+	display: block;
+}
+
+@media ( max-width: 782px ) {
+	.wccc-wrap .form-table:has( tr .wccc-template ) tbody {
+		grid-template-columns: 1fr;
+	}
+}
+
+.wccc-wrap .form-table tr:has( .wccc-template ) th,
+.wccc-wrap .form-table tr:has( .wccc-template ) td {
+	display: block;
+	padding: 0;
+	width: auto;
+}
+
+.wccc-wrap .form-table tr:has( .wccc-template ) th {
+	font-size: 14px;
+	padding: 0 0 8px;
+}
+
+.wccc-tmpl-tools {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 8px 0;
+}
+
+.wccc-count {
+	color: #50575e;
+	font-size: 12px;
+}
+
+.wccc-preview-wrap {
+	background: #f6f7f7;
+	border: 1px dashed #c3c4c7;
+	line-height: 1.9;
+	margin-top: 8px;
+	padding: 8px 10px;
+	word-break: break-word;
+}
+
+/* The Melipayamak pattern note between the wallet cards and the occasion rows. */
+.wccc-pattern-note {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-inline-start: 4px solid #2271b1;
+	margin: 20px 0 16px;
+	padding: 4px 16px 12px;
+}
+
+.wccc-pattern-title {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 8px 0;
+}
+
+.wccc-pattern-note p {
+	margin: 6px 0;
+}
+
+.wccc-pattern-code {
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	display: inline-block;
+	direction: ltr;
+	font-size: 13px;
+	margin: 6px 0;
+	padding: 6px 12px;
+	unicode-bidi: embed;
+}
+
+/* Occasion table */
+.wccc-occasion-layout {
+	align-items: flex-start;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+}
+
+.wccc-occasion-side {
+	flex: 1 1 260px;
+	max-width: 100%;
+	min-width: 0;
+}
+
+.wccc-occasion-main {
+	flex: 3 1 560px;
+	max-width: 100%;
+	min-width: 0;
+	overflow-x: auto;
+}
+
+.wccc-run-now {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	margin: 0 0 16px;
+	padding: 12px;
+}
+
+.wccc-occasion-table {
+	border: 1px solid #c3c4c7;
+}
+
+.wccc-occasion-table td {
+	vertical-align: top;
+}
+
+.wccc-occasion-table input[type="text"],
+.wccc-occasion-table select,
+.wccc-occasion-table textarea {
+	max-width: 100%;
+}
+
+.wccc-col-date select {
+	max-width: 92px;
+	min-width: 64px;
+}
+
+.wccc-col-date .wccc-year-wrap {
+	display: inline-block;
+}
+
+.wccc-col-date .wccc-year-wrap[hidden] {
+	display: none;
+}
+
+.wccc-occasion-table td.wccc-col-on {
+	padding-top: 14px;
+}
+
+.wccc-new-row-help {
+	margin-top: 8px;
+}
+
+/* Reports */
+.wccc-table-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.wccc-report-table td {
+	vertical-align: top;
+}
+
+.wccc-report-table .wccc-log-message {
+	max-width: 380px;
+}
+
+.wccc-report-table .wccc-log-message > span {
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wccc-status {
+	font-weight: 600;
+}
+
+.wccc-log-sent,
+.wccc-status-paid {
+	color: #007017;
+}
+
+.wccc-log-queued,
+.wccc-status-pending {
+	color: #996800;
+}
+
+.wccc-log-failed,
+.wccc-log-skipped,
+.wccc-status-cancelled,
+.wccc-status-reversed,
+.wccc-status-expired {
+	color: #b32d2e;
+}
+
+.wccc-deleted {
+	color: #50575e;
+}
+
+.wccc-tablenav {
+	height: auto;
+	margin: 6px 0;
+	min-height: 2em;
+}
+
+.wccc-cancel {
+	color: #b32d2e;
+}
+
+.wccc-cancel:hover {
+	color: #d63638;
+}
+
+/* Confirmation page of the cancel action */
+.wccc-confirm .button {
+	margin-inline-end: 8px;
+}
+
+.wccc-button-danger {
+	background: #d63638;
+	border-color: #d63638;
+	color: #fff;
+}
+
+.wccc-button-danger:hover {
+	background: #b32d2e;
+	border-color: #b32d2e;
+	color: #fff;
+}
+
+/* Phones: the occasion table becomes stacked rows with their own labels. */
+@media ( max-width: 782px ) {
+	.wccc-occasion-table,
+	.wccc-occasion-table tbody {
+		display: block;
+		width: 100%;
+	}
+
+	.wccc-occasion-table thead {
+		display: none;
+	}
+
+	.wccc-occasion-table tr {
+		border: 1px solid #c3c4c7;
+		display: block;
+		margin: 0 0 12px;
+	}
+
+	.wccc-occasion-table td {
+		border: 0;
+		display: block;
+		padding: 8px 10px;
+		width: 100% !important;
+	}
+
+	.wccc-occasion-table td::before {
+		content: attr(data-label);
+		display: block;
+		font-weight: 600;
+		margin-bottom: 4px;
+	}
+}

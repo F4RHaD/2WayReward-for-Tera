@@ -1,0 +1,1358 @@
+# Translation of the Customer Club plugin.
+# Copyright (C) 2026 Customer Club
+# This file is distributed under the same license as the Customer Club for WooCommerce plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Customer Club for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 12:00+0000\n"
+"X-Generator: wccc_build_i18n.py\n"
+"X-Domain: wc-customer-club\n"
+
+#: includes/class-wccc-account-page.php:53
+msgid "Introduce friends"
+msgstr ""
+
+#: includes/class-wccc-account-page.php:81
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-wccc-account-page.php:82
+msgid "Could not copy. Please select the link and copy it yourself."
+msgstr ""
+
+#: includes/class-wccc-account-page.php:83
+msgid "My invitation link"
+msgstr ""
+
+#: includes/class-wccc-account-page.php:84
+msgid "Shop with this link and get a welcome gift:"
+msgstr ""
+
+#: includes/class-wccc-account-page.php:100
+#: includes/class-wccc-referrals.php:60
+#: includes/class-wccc-referrals.php:689
+msgid "Friend referrals are turned off at the moment."
+msgstr ""
+
+#: includes/class-wccc-account-page.php:134
+msgid "The person who introduced you is already recorded."
+msgstr ""
+
+#: includes/class-wccc-account-page.php:149
+msgid "Completed"
+msgstr ""
+
+#: includes/class-wccc-admin.php:66
+#: includes/class-wccc-admin.php:153
+#: includes/class-wccc-occasions.php:512
+msgid "Customer Club"
+msgstr ""
+
+#: includes/class-wccc-admin.php:88
+msgid "characters"
+msgstr ""
+
+#: includes/class-wccc-admin.php:89
+#: includes/class-wccc-admin.php:104
+msgid "SMS"
+msgstr ""
+
+#: includes/class-wccc-admin.php:102
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-wccc-admin.php:103
+#: includes/class-wccc-admin.php:376
+msgid "Friend referrals"
+msgstr ""
+
+#: includes/class-wccc-admin.php:105
+#: includes/class-wccc-admin.php:444
+msgid "Occasions"
+msgstr ""
+
+#: includes/class-wccc-admin.php:106
+msgid "Reports"
+msgstr ""
+
+#: includes/class-wccc-admin.php:107
+msgid "General settings"
+msgstr ""
+
+#: includes/class-wccc-admin.php:142
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/class-wccc-admin.php:155
+msgid "Customer Club sections"
+msgstr ""
+
+#: includes/class-wccc-admin.php:207
+msgid "The settings were saved."
+msgstr ""
+
+#: includes/class-wccc-admin.php:288
+msgid "WooCommerce is not active. The Customer Club needs WooCommerce; please activate it."
+msgstr ""
+
+#: includes/class-wccc-admin.php:292
+msgid "The wallet plugin (TeraWallet) is not active. Friend referrals, reward payments and wallet SMS are paused until you activate it."
+msgstr ""
+
+#: includes/class-wccc-admin.php:295
+msgid "\"Persian WooCommerce\" is not active (or its Jalali calendar is not loaded). Date of birth and occasion SMS are paused until you activate it."
+msgstr ""
+
+#: includes/class-wccc-admin.php:298
+msgid "The \"Persian WooCommerce SMS\" plugin is not active. No SMS is sent until you activate it and connect it to an SMS panel."
+msgstr ""
+
+#: includes/class-wccc-admin.php:315
+msgid "Customer Club:"
+msgstr ""
+
+#: includes/class-wccc-admin.php:341
+msgid "Wallet (TeraWallet)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:343
+msgid "Active. Rewards are added to and taken from wallets only through this plugin."
+msgstr ""
+
+#: includes/class-wccc-admin.php:344
+msgid "Not active. Friend referrals, reward payments and wallet SMS are paused."
+msgstr ""
+
+#: includes/class-wccc-admin.php:349
+msgid "Persian WooCommerce (Jalali calendar)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:351
+msgid "Active. The date of birth and the occasion dates use its Jalali calendar."
+msgstr ""
+
+#: includes/class-wccc-admin.php:352
+msgid "Not active. The date of birth and occasion SMS are paused."
+msgstr ""
+
+#: includes/class-wccc-admin.php:357
+msgid "Persian WooCommerce SMS"
+msgstr ""
+
+#: includes/class-wccc-admin.php:359
+msgid "Active. All messages are sent through this plugin; no panel settings are stored here."
+msgstr ""
+
+#: includes/class-wccc-admin.php:360
+msgid "Not active. No SMS is sent."
+msgstr ""
+
+#: includes/class-wccc-admin.php:365
+msgid "Shop currency"
+msgstr ""
+
+#: includes/class-wccc-admin.php:368
+msgid "The shop currency is %1$s (%2$s). All amounts of this plugin are entered and shown in this unit."
+msgstr ""
+
+#: includes/class-wccc-admin.php:378
+msgid "Switched on. Customers can share their invitation link."
+msgstr ""
+
+#: includes/class-wccc-admin.php:379
+msgid "Switched off (the default). Check the reward amounts on the \"Friend referrals\" tab and then switch it on."
+msgstr ""
+
+#: includes/class-wccc-admin.php:385
+msgid "Referral feature of TeraWallet"
+msgstr ""
+
+#: includes/class-wccc-admin.php:386
+msgid "It is switched on too. Turn one of the two off (its own or this one), otherwise a customer can be rewarded twice for one invitation."
+msgstr ""
+
+#: includes/class-wccc-admin.php:393
+#: includes/class-wccc-admin.php:401
+#: includes/class-wccc-admin.php:405
+msgid "Daily job"
+msgstr ""
+
+#: includes/class-wccc-admin.php:396
+msgid "Next run: %s (Tehran time). It sends the birthday and occasion messages of that day."
+msgstr ""
+
+#: includes/class-wccc-admin.php:401
+msgid "It is running right now."
+msgstr ""
+
+#: includes/class-wccc-admin.php:406
+msgid "No run is scheduled at the moment. Save the \"General settings\" tab once to schedule it again."
+msgstr ""
+
+#: includes/class-wccc-admin.php:410
+#: includes/class-wccc-admin.php:1142
+#: includes/class-wccc-admin.php:1396
+#: templates/account-club.php:111
+#: templates/account-club.php:123
+msgid "Status"
+msgstr ""
+
+#: includes/class-wccc-admin.php:421
+msgid "Numbers"
+msgstr ""
+
+#: includes/class-wccc-admin.php:423
+msgid "Referrals recorded"
+msgstr ""
+
+#: includes/class-wccc-admin.php:424
+msgid "Rewards awaiting the first purchase"
+msgstr ""
+
+#: includes/class-wccc-admin.php:429
+msgid "Referrals paid, %s in total"
+msgstr ""
+
+#: includes/class-wccc-admin.php:433
+msgid "SMS sent this month"
+msgstr ""
+
+#: includes/class-wccc-admin.php:440
+msgid "Referral settings"
+msgstr ""
+
+#: includes/class-wccc-admin.php:442
+msgid "SMS texts"
+msgstr ""
+
+#: includes/class-wccc-admin.php:521
+msgid "The plugin tables do not exist yet, so no numbers or reports can be shown. WordPress tries to create them again on every visit to the admin area. If this message stays, ask your host whether the database user may create tables."
+msgstr ""
+
+#: includes/class-wccc-admin.php:584
+msgid "The wallet plugin (TeraWallet) is not active. You can prepare the settings, but nothing is recorded or paid until it is activated."
+msgstr ""
+
+#: includes/class-wccc-admin.php:587
+msgid "The referral feature built into TeraWallet is switched on too. Turn one of the two off, otherwise a customer can be rewarded twice for one invitation."
+msgstr ""
+
+#: includes/class-wccc-admin.php:592
+msgid "How it works: a customer shares her invitation link. A friend who registers through the link is recorded under her name. When the friend's first order reaches the selected status and the minimum amount, both wallets are credited, once only."
+msgstr ""
+
+#: includes/class-wccc-admin.php:607
+msgid "The \"Persian WooCommerce SMS\" plugin is not active. The texts can be prepared, but nothing is sent."
+msgstr ""
+
+#: includes/class-wccc-admin.php:610
+msgid "The wallet plugin (TeraWallet) is not active, so the wallet event messages are not triggered."
+msgstr ""
+
+#: includes/class-wccc-admin.php:615
+msgid "The test button sends the current text of its box, filled with sample values, to the mobile number of your own profile. Every test send costs one SMS. A message of up to 70 characters is one SMS; longer messages are split into parts of 67 characters."
+msgstr ""
+
+#: includes/class-wccc-admin.php:645
+#: includes/class-wccc-deps.php:259
+#: includes/class-wccc-deps.php:270
+#: templates/account-club.php:122
+msgid "Customer"
+msgstr ""
+
+#: includes/class-wccc-admin.php:651
+#: includes/class-wccc-occasions.php:580
+msgid "Nowruz"
+msgstr ""
+
+#: includes/class-wccc-admin.php:652
+#: includes/class-wccc-admin.php:947
+#: includes/class-wccc-occasions.php:611
+#: includes/class-wccc-occasions.php:654
+msgid "Birthday"
+msgstr ""
+
+#: includes/class-wccc-admin.php:661
+#: includes/class-wccc-admin.php:797
+#: includes/class-wccc-admin.php:1057
+#: includes/class-wccc-admin.php:1495
+#: includes/class-wccc-admin.php:1567
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-wccc-admin.php:670
+msgid "The message type is not valid."
+msgstr ""
+
+#: includes/class-wccc-admin.php:682
+msgid "You have sent too many test messages. Please wait about %s minutes and try again."
+msgstr ""
+
+#: includes/class-wccc-admin.php:700
+msgid "The \"Persian WooCommerce SMS\" plugin is not active, so no test message can be sent."
+msgstr ""
+
+#: includes/class-wccc-admin.php:709
+msgid "There is no valid mobile number on your own profile, so the test message was not sent. Open %1$s%2$s%3$s and enter your number in the phone field of the billing address, then try again."
+msgstr ""
+
+#: includes/class-wccc-admin.php:711
+msgid "your profile"
+msgstr ""
+
+#: includes/class-wccc-admin.php:728
+msgid "The test message was not sent: %s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:759
+msgid "The test message \"%1$s\" was sent to %2$s."
+msgstr ""
+
+#: includes/class-wccc-admin.php:771
+msgid "The test message \"%1$s\" could not be sent to %2$s. Error: %3$s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:810
+msgid "The occasion list was saved."
+msgstr ""
+
+#: includes/class-wccc-admin.php:822
+#: includes/class-wccc-occasions.php:812
+msgid "Occasion SMS is switched off on the SMS tab."
+msgstr ""
+
+#: includes/class-wccc-admin.php:825
+msgid "The Jalali calendar of \"Persian WooCommerce\" is not available, so no date can be checked and nothing is sent."
+msgstr ""
+
+#: includes/class-wccc-admin.php:828
+msgid "The \"Persian WooCommerce SMS\" plugin is not active, so nothing can be sent."
+msgstr ""
+
+#: includes/class-wccc-admin.php:841
+msgid "Ready. The job runs every day at %1$s:00 (Tehran time) and sends at most %2$s messages per run; the rest follow in an automatic next run."
+msgstr ""
+
+#: includes/class-wccc-admin.php:851
+msgid "Run the daily job now"
+msgstr ""
+
+#: includes/class-wccc-admin.php:852
+msgid "Meant for testing: it reserves today's birthday and occasion messages exactly like the scheduled run, without repeating any message that was already sent. Reserved messages are delivered in the background within a few minutes."
+msgstr ""
+
+#: includes/class-wccc-admin.php:857
+msgid "Two kinds of dates: a fixed date that returns every year (for example Nowruz), and a date of one specific year. Lunar occasions such as Women's Day move every year, so enter them again each year as a new row; nothing is hard-coded. Each customer receives one message per occasion per year, and only after agreeing to it in the account details form."
+msgstr ""
+
+#: includes/class-wccc-admin.php:873
+#: includes/class-wccc-admin.php:938
+msgid "On"
+msgstr ""
+
+#: includes/class-wccc-admin.php:874
+#: includes/class-wccc-admin.php:943
+msgid "Occasion"
+msgstr ""
+
+#: includes/class-wccc-admin.php:875
+#: includes/class-wccc-admin.php:963
+msgid "Date type"
+msgstr ""
+
+#: includes/class-wccc-admin.php:876
+#: includes/class-wccc-admin.php:975
+#: includes/class-wccc-admin.php:1393
+msgid "Date"
+msgstr ""
+
+#: includes/class-wccc-admin.php:877
+#: includes/class-wccc-admin.php:995
+msgid "SMS text"
+msgstr ""
+
+#: includes/class-wccc-admin.php:878
+#: includes/class-wccc-admin.php:1010
+#: includes/class-wccc-admin.php:1014
+msgid "Delete"
+msgstr ""
+
+#: includes/class-wccc-admin.php:909
+msgid "To add an occasion, fill in the last (empty) row; it becomes a normal row after saving. To take a date out, tick \"Delete\"."
+msgstr ""
+
+#: includes/class-wccc-admin.php:910
+msgid "Save the occasion list"
+msgstr ""
+
+#: includes/class-wccc-admin.php:948
+msgid "Sent on each customer's own date of birth."
+msgstr ""
+
+#: includes/class-wccc-admin.php:951
+msgid "New occasion"
+msgstr ""
+
+#: includes/class-wccc-admin.php:957
+msgid "For example: Women's Day"
+msgstr ""
+
+#: includes/class-wccc-admin.php:968
+msgid "Fixed date, every year"
+msgstr ""
+
+#: includes/class-wccc-admin.php:969
+msgid "A date of one year only (enter it again each year)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:977
+msgid "Each customer's own date of birth"
+msgstr ""
+
+#: includes/class-wccc-admin.php:983
+#: includes/class-wccc-occasions.php:371
+msgid "Year"
+msgstr ""
+
+#: includes/class-wccc-admin.php:986
+#: includes/class-wccc-occasions.php:378
+msgid "Month"
+msgstr ""
+
+#: includes/class-wccc-admin.php:987
+#: includes/class-wccc-occasions.php:385
+msgid "Day"
+msgstr ""
+
+#: includes/class-wccc-admin.php:989
+msgid "This date belongs to a past year. Enter the new date as a new row."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1006
+#: includes/class-wccc-settings.php:394
+msgid "Preview:"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1064
+msgid "The occasions module is not available."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1074
+msgid "The daily job ran and reserved %s occasion message. It is delivered in the background within a few minutes."
+msgid_plural "The daily job ran and reserved %s occasion messages. They are delivered in the background within a few minutes."
+msgstr[0] "کار روزانه اجرا شد و %s پیامک مناسبت رزرو کرد. پیامک در پس‌زمینه و در چند دقیقه بعد ارسال می‌شود."
+msgstr[1] "کار روزانه اجرا شد و %s پیامک مناسبت رزرو کرد. پیامک‌ها در پس‌زمینه و در چند دقیقه بعد ارسال می‌شوند."
+
+#: includes/class-wccc-admin.php:1123
+msgid "Referrals"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1128
+msgid "All"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1139
+msgid "No."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1140
+msgid "Referrer"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1141
+msgid "Invited friend"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1143
+msgid "Reward"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1144
+msgid "Recorded"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1145
+msgid "Action"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1153
+msgid "No referrals have been recorded yet."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1240
+msgid "Referrer: %s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1242
+msgid "Friend: %s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1250
+msgid "Paid: %s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1267
+#: includes/class-wccc-admin.php:1767
+msgid "Cancel the referral"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1288
+msgid "%s (not paid)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1300
+#: includes/class-wccc-admin.php:1422
+#: includes/class-wccc-admin.php:1751
+#: includes/class-wccc-admin.php:1752
+msgid "Deleted account (#%s)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1334
+msgid "Order #%s"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1385
+msgid "SMS log"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1386
+msgid "Every message of the last 30 days that was queued, sent, failed or skipped. Older rows are deleted automatically once a day."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1394
+msgid "Recipient"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1395
+msgid "Message type"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1397
+#: includes/class-wccc-admin.php:1483
+msgid "Message"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1405
+msgid "No message has been sent yet."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1455
+msgid "Queued"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1456
+msgid "Sent"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1457
+msgid "Failed"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1458
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1476
+msgid "Birthday SMS"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1511
+#: includes/class-wccc-admin.php:1519
+#: includes/class-wccc-rewards.php:764
+msgid "The referral was not found."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1521
+msgid "The rewards were already paid, but the wallet plugin (TeraWallet) is not active, so they cannot be taken back right now. Activate it and try again."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1525
+msgid "The referral was cancelled."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1527
+msgid "The referral could not be cancelled."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1547
+msgid "Correct a referrer (special cases)"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1548
+msgid "Customers can enter a referrer only once, before their first order, and it can never be changed on their side. Use this form only for special cases: a mistyped code, a lost cookie, a wrong entry. Everything is recorded in the referral row."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1553
+msgid "Invited friend (user id or e-mail):"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1555
+msgid "Referrer (user id, e-mail or referral code):"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1557
+msgid "Save correction"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1586
+msgid "No account was found for the invited friend. Enter a user id, an e-mail address or a referral code."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1589
+msgid "No account was found for the referrer. Enter a user id, an e-mail address or a referral code."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1607
+msgid "Corrected: the referrer of \"%1$s\" is now \"%2$s\". The old referral row was closed and the reward history stays untouched."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1619
+msgid "Recorded: the referrer of \"%1$s\" is now \"%2$s\"."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1678
+#: includes/class-wccc-referrals.php:508
+msgid "The user account could not be found."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1681
+#: includes/class-wccc-referrals.php:511
+msgid "You cannot introduce yourself."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1689
+msgid "The reward of this referral was already paid (or taken back), so the referrer can no longer be corrected. Cancel the referral first if that is really what you want."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1703
+msgid "Referrer corrected by the store."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1710
+#: includes/class-wccc-referrals.php:579
+#: includes/class-wccc-referrals.php:606
+msgid "The referral could not be saved. Please try again later."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1750
+msgid "Do you really want to cancel the referral from \"%1$s\" to \"%2$s\"? Its status is \"%3$s\"."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1755
+msgid "The rewards were already paid. Cancelling takes them back from both wallets, as far as the balances allow."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1755
+msgid "No reward has been paid yet. Cancelling only closes the referral."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1763
+msgid "Yes, cancel it"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1764
+msgid "No, go back"
+msgstr ""
+
+#: includes/class-wccc-admin.php:1814
+msgid "The daily job is scheduled; its next run is %s (Tehran time). Saving this page schedules it again for the chosen hour."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1816
+msgid "The daily job is running right now."
+msgstr ""
+
+#: includes/class-wccc-admin.php:1818
+msgid "The daily job is not scheduled at the moment. Saving this page schedules it."
+msgstr ""
+
+#: includes/class-wccc-install.php:138
+msgid "The plugin tables could not be created. Please check the WordPress debug log."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:181
+msgid "Please choose the complete date of birth (year, month and day)."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:189
+msgid "The Jalali calendar is not available right now, so the date of birth was not saved. Please try again later."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:199
+msgid "The date of birth you chose is not a valid date."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:335
+msgid "Farvardin"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:336
+msgid "Ordibehesht"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:337
+msgid "Khordad"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:338
+msgid "Tir"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:339
+msgid "Mordad"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:340
+msgid "Shahrivar"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:341
+msgid "Mehr"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:342
+msgid "Aban"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:343
+msgid "Azar"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:344
+msgid "Dey"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:345
+msgid "Bahman"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:346
+msgid "Esfand"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:367
+msgid "Date of birth (Solar Hijri)"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:370
+msgid "Year of birth"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:377
+msgid "Month of birth"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:384
+msgid "Day of birth"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:419
+msgid "Send me congratulations SMS on my birthday and special occasions"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:433
+msgid "Send me an SMS when credit is added to my wallet"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:513
+msgid "SMS and date of birth"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:515
+msgid "Stored as a Gregorian date."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:518
+msgid "The Jalali calendar is not available, so the date of birth and occasion SMS cannot be edited here."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:574
+msgid "Dear {name}, happy birthday! We wish you a wonderful year ahead. {site_name}"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:584
+msgid "Dear {name}, happy {occasion}! May the new year bring you health and joy. {site_name}"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:654
+msgid "Row %s"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:683
+msgid "the occasion name is missing"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:692
+#: includes/class-wccc-occasions.php:697
+msgid "the date is not a valid Solar Hijri date"
+msgstr ""
+
+#: includes/class-wccc-occasions.php:763
+msgid "%1$s: %2$s. Your change was not saved and the previous version of the row was kept."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:767
+msgid "%1$s: %2$s. The row was not saved."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:815
+msgid "The \"Persian WooCommerce SMS\" plugin is not active, so no SMS can be sent."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:818
+msgid "The \"Persian WooCommerce\" plugin is not active, so Jalali dates cannot be used."
+msgstr ""
+
+#: includes/class-wccc-occasions.php:873
+msgid "The Jalali calendar is not available right now."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:63
+msgid "The wallet plugin (TeraWallet) is not active, so friend referrals are paused."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:122
+msgid "Awaiting purchase"
+msgstr ""
+
+#: includes/class-wccc-referrals.php:123
+msgid "Reward paid"
+msgstr ""
+
+#: includes/class-wccc-referrals.php:124
+msgid "Expired"
+msgstr ""
+
+#: includes/class-wccc-referrals.php:125
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-wccc-referrals.php:126
+msgid "Reward taken back"
+msgstr ""
+
+#: includes/class-wccc-referrals.php:514
+#: includes/class-wccc-referrals.php:584
+#: includes/class-wccc-referrals.php:589
+msgid "A referrer is already recorded for this account and cannot be changed."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:520
+msgid "A referrer can only be recorded before the first order. Later the store can correct it from the admin panel."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:537
+msgid "This referrer has reached the daily referral limit. Please try again tomorrow."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:542
+msgid "The referrer and the invited friend cannot share a mobile number."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:621
+msgid "Please log in first."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:624
+msgid "A referrer is already recorded for your account and cannot be changed."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:629
+msgid "A referrer can only be entered before your first order."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:677
+msgid "Your session has expired. Please refresh the page and try again."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:692
+msgid "You have tried too many times. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:704
+msgid "The referrer code is not valid. Copy the code or the link exactly as you received it."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:708
+msgid "No referrer was found with this code. Please check it and try again."
+msgstr ""
+
+#: includes/class-wccc-referrals.php:716
+msgid "Your referrer was recorded. After your first qualifying order, the gift will be added to your wallet."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:222
+msgid "Not the first order of this customer; the referral-code SMS was not sent."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:491
+msgid "Cancelled: same mobile number as the referrer."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:495
+msgid "Cancelled: same order address as the referrer."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:520
+msgid "Referrer reward skipped: total reward cap reached."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:540
+msgid "Referral reward: your friend's first order #%s."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:568
+msgid "Welcome gift for your first order #%s (friend invitation)."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:631
+msgid "Reward taken back: order #%s was refunded or cancelled."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:729
+msgid "referrer (wallet balance too low)"
+msgstr ""
+
+#: includes/class-wccc-rewards.php:736
+msgid "invited friend (wallet balance too low)"
+msgstr ""
+
+#: includes/class-wccc-rewards.php:742
+msgid "Not taken back: %s."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:767
+msgid "This referral was already cancelled or reversed."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:772
+msgid "Referral reward taken back by the store."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:773
+msgid "Cancelled by the store; rewards taken back."
+msgstr ""
+
+#: includes/class-wccc-rewards.php:781
+msgid "Cancelled by the store."
+msgstr ""
+
+#: includes/class-wccc-settings.php:81
+#: includes/class-wccc-settings.php:647
+msgid "Cashback SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:82
+#: includes/class-wccc-settings.php:648
+msgid "Referrer reward SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:83
+#: includes/class-wccc-settings.php:649
+msgid "Invited friend gift SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:84
+#: includes/class-wccc-settings.php:650
+msgid "Manual credit SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:85
+#: includes/class-wccc-settings.php:651
+msgid "First purchase: your referral code"
+msgstr ""
+
+#: includes/class-wccc-settings.php:249
+msgid "Enable friend referrals"
+msgstr ""
+
+#: includes/class-wccc-settings.php:249
+msgid "When off, referral links, cookies, manual entry and reward payments are all paused."
+msgstr ""
+
+#: includes/class-wccc-settings.php:250
+msgid "Issue the invitation link only after the first purchase"
+msgstr ""
+
+#: includes/class-wccc-settings.php:250
+msgid "When on (recommended), a customer without any real order sees a clear notice instead of the invitation link. The referrer form on the account page stays available until the first order. Protects against fake accounts that only collect rewards."
+msgstr ""
+
+#: includes/class-wccc-settings.php:251
+msgid "Referrer reward (%s)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:251
+msgid "Amount added to the wallet of the person who sent the invitation, after the invited friend's first qualifying order."
+msgstr ""
+
+#: includes/class-wccc-settings.php:252
+msgid "Invited friend's gift (%s)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:252
+msgid "Welcome gift added to the invited friend's wallet with the same order. Both amounts are paid only once."
+msgstr ""
+
+#: includes/class-wccc-settings.php:253
+msgid "Minimum order amount (%s)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:253
+msgid "Orders below this total (after discounts and refunds) do not trigger any reward."
+msgstr ""
+
+#: includes/class-wccc-settings.php:254
+msgid "Order status that pays the reward"
+msgstr ""
+
+#: includes/class-wccc-settings.php:254
+msgid "The reward is paid when the invited friend's order reaches this status."
+msgstr ""
+
+#: includes/class-wccc-settings.php:255
+msgid "Referral validity (days)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:255
+msgid "If the invited friend has no qualifying order within this period, the referral expires."
+msgstr ""
+
+#: includes/class-wccc-settings.php:256
+msgid "Cookie lifetime (days)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:256
+msgid "How long a visitor keeps the referrer's identifier in the cookie after clicking the link."
+msgstr ""
+
+#: includes/class-wccc-settings.php:257
+#: includes/class-wccc-settings.php:611
+msgid "Daily referral limit"
+msgstr ""
+
+#: includes/class-wccc-settings.php:257
+msgid "Maximum number of referrals recorded per referrer per day. 0 means unlimited."
+msgstr ""
+
+#: includes/class-wccc-settings.php:258
+msgid "Total reward cap per referrer (%s)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:258
+msgid "Once a referrer has received this much, no further reward is paid to them (the invited friend still gets the gift). 0 means unlimited."
+msgstr ""
+
+#: includes/class-wccc-settings.php:259
+msgid "Block identical mobile numbers"
+msgstr ""
+
+#: includes/class-wccc-settings.php:259
+msgid "A referral is rejected or cancelled when the referrer and the invited friend share a mobile number (billing phone and, with Pinova, the login mobile)."
+msgstr ""
+
+#: includes/class-wccc-settings.php:260
+msgid "Block identical order addresses (optional)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:260
+msgid "Before paying, the billing address of the qualifying order is compared with the referrer's earlier orders; a match cancels the referral."
+msgstr ""
+
+#: includes/class-wccc-settings.php:261
+msgid "Take rewards back after a refund"
+msgstr ""
+
+#: includes/class-wccc-settings.php:261
+msgid "When a paid referral's order is later fully refunded or cancelled, the rewards are debited from both wallets. Off by default."
+msgstr ""
+
+#: includes/class-wccc-settings.php:280
+msgid "Wallet event SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:280
+msgid "One SMS for cashback, one for each referral reward and one for manual wallet credit by the store. Withdrawals and payments never send an SMS."
+msgstr ""
+
+#: includes/class-wccc-settings.php:281
+msgid "Sent after the cashback of a purchase is added to the wallet."
+msgstr ""
+
+#: includes/class-wccc-settings.php:282
+msgid "Sent to the referrer when their friend's first order pays the reward."
+msgstr ""
+
+#: includes/class-wccc-settings.php:283
+msgid "Sent to the invited friend with the same order."
+msgstr ""
+
+#: includes/class-wccc-settings.php:284
+msgid "Sent when the store adds credit to a customer's wallet by hand."
+msgstr ""
+
+#: includes/class-wccc-settings.php:285
+msgid "Sent once after the first completed order of a customer who has not bought before: their referral code plus both reward amounts, so they start inviting friends. Earlier statuses (processing, on-hold, …) do not send it, because the order may still run into a problem. Only sent while referral links are gated behind the first purchase."
+msgstr ""
+
+#: includes/class-wccc-settings.php:286
+msgid "Occasion and birthday SMS"
+msgstr ""
+
+#: includes/class-wccc-settings.php:286
+msgid "Daily job at the configured hour (Tehran time). Only customers who have not opted out receive these messages."
+msgstr ""
+
+#: includes/class-wccc-settings.php:287
+msgid "Occasion SMS on by default"
+msgstr ""
+
+#: includes/class-wccc-settings.php:287
+msgid "Initial state for customers who never chose. When off, messages are only sent after the customer turns the option on in the account details form."
+msgstr ""
+
+#: includes/class-wccc-settings.php:288
+msgid "Unsubscribe line"
+msgstr ""
+
+#: includes/class-wccc-settings.php:288
+msgid "Optional text appended to every occasion SMS, for example the opt-out line of your SMS panel such as \"لغو 11\"."
+msgstr ""
+
+#: includes/class-wccc-settings.php:292
+#: includes/class-wccc-settings.php:652
+msgid "Send delay of the first-purchase SMS (minutes)"
+msgstr ""
+
+#: includes/class-wccc-settings.php:292
+msgid "How long after the first order is completed the referral-code SMS is sent. The message is reserved the moment the order is completed and only its delivery waits. 0 sends it right away. Example: 60 sends it one hour after the purchase."
+msgstr ""
+
+#: includes/class-wccc-settings.php:329
+#: includes/class-wccc-settings.php:667
+msgid "Occasion SMS send hour"
+msgstr ""
+
+#: includes/class-wccc-settings.php:329
+msgid "Hour of the day (0–23) in Tehran time at which the daily job runs."
+msgstr ""
+
+#: includes/class-wccc-settings.php:330
+#: includes/class-wccc-settings.php:668
+msgid "Maximum SMS per run"
+msgstr ""
+
+#: includes/class-wccc-settings.php:330
+msgid "Each run sends at most this many occasion messages; the rest follow in an automatic next run."
+msgstr ""
+
+#: includes/class-wccc-settings.php:373
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-wccc-settings.php:393
+msgid "Send a test message to my mobile"
+msgstr ""
+
+#: includes/class-wccc-settings.php:424
+msgid "pattern code"
+msgstr ""
+
+#: includes/class-wccc-settings.php:426
+msgid "Using a Melipayamak pattern (shared service number)?"
+msgstr ""
+
+#: includes/class-wccc-settings.php:429
+msgid "Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel the way the panel asks, and fill the text here following the same layout. The pattern looks like this — the first parameter after the code is inserted in place of {name}, the second in place of {amount} and so on, and the last parameter of your text becomes the mobile number column:"
+msgstr ""
+
+#: includes/class-wccc-settings.php:433
+msgid "For example, when the pattern has two parameters, your text may only use {name} and {amount}. The parameters are matched by their order, separated by semicolons, and the mobile number stands after the last one. Ask Melipayamak support for the exact wording of your pattern."
+msgstr ""
+
+#: includes/class-wccc-settings.php:489
+msgid "\"%1$s\" must be a whole number between %2$s and %3$s. The previous value was kept."
+msgstr ""
+
+#: includes/class-wccc-settings.php:515
+msgid "\"%s\" must be a non-negative number. The previous value was kept."
+msgstr ""
+
+#: includes/class-wccc-settings.php:541
+msgid "\"%1$s\": %2$s. The previous text was kept."
+msgstr ""
+
+#: includes/class-wccc-settings.php:566
+msgid "The text cannot be empty or longer than 600 characters"
+msgstr ""
+
+#: includes/class-wccc-settings.php:581
+msgid "It contains unknown variable(s): %s"
+msgstr ""
+
+#: includes/class-wccc-settings.php:605
+msgid "Referrer reward"
+msgstr ""
+
+#: includes/class-wccc-settings.php:606
+msgid "Invited friend's gift"
+msgstr ""
+
+#: includes/class-wccc-settings.php:607
+msgid "Minimum order amount"
+msgstr ""
+
+#: includes/class-wccc-settings.php:608
+msgid "Total reward cap"
+msgstr ""
+
+#: includes/class-wccc-settings.php:609
+msgid "Referral validity"
+msgstr ""
+
+#: includes/class-wccc-settings.php:610
+msgid "Cookie lifetime"
+msgstr ""
+
+#: includes/class-wccc-settings.php:618
+msgid "The selected order status is not valid. The previous value was kept."
+msgstr ""
+
+#: includes/class-wccc-settings.php:642
+msgid "The unsubscribe line cannot be longer than 100 characters. The previous text was kept."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:187
+msgid "It could not be delivered within one day."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:219
+msgid "The SMS plugin is not active."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:225
+msgid "There is no valid mobile number or the message is empty."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:240
+msgid "The SMS panel gave an unexpected answer."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:270
+msgid "The user account no longer exists."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:276
+msgid "No valid mobile number on the account."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:282
+msgid "The user does not want SMS notifications or the message is empty."
+msgstr ""
+
+#: includes/class-wccc-sms-adapter.php:296
+msgid "Unknown error."
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:48
+msgid "Referral reward (referrer)"
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:49
+msgid "Paid by Customer Club when an invited friend completes a first order."
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:53
+msgid "Referral gift (invited friend)"
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:54
+msgid "Welcome gift paid by Customer Club with the invited friend's first order."
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:58
+msgid "Customer Club reversal"
+msgstr ""
+
+#: includes/class-wccc-wallet-bridge.php:59
+msgid "Referral reward taken back after a refund or an admin cancellation."
+msgstr ""
+
+#: templates/account-club.php:23
+msgid "Your invitation link"
+msgstr ""
+
+#: templates/account-club.php:28
+msgid "When a friend registers through your link and their first order is completed, %1$s is added to your wallet and %2$s to your friend's wallet."
+msgstr ""
+
+#: templates/account-club.php:38
+msgid "The first order must be at least %1$s and reach the status \"%2$s\" within %3$s days of registration."
+msgstr ""
+
+#: templates/account-club.php:48
+msgid "Copy link"
+msgstr ""
+
+#: templates/account-club.php:49
+msgid "Share"
+msgstr ""
+
+#: templates/account-club.php:57
+msgid "Your invitation link will appear here as soon as your first order reaches the status \"%s\". Until then it is not issued yet. After your first purchase, come back to this page."
+msgstr ""
+
+#: templates/account-club.php:63
+msgid "Your invitation link could not be created. Please contact the store."
+msgstr ""
+
+#: templates/account-club.php:70
+msgid "Friends introduced"
+msgstr ""
+
+#: templates/account-club.php:74
+msgid "Waiting for first purchase"
+msgstr ""
+
+#: templates/account-club.php:78
+msgid "Rewards received"
+msgstr ""
+
+#: templates/account-club.php:84
+msgid "Were you introduced by a friend?"
+msgstr ""
+
+#: templates/account-club.php:85
+msgid "If you did not register through an invitation link, enter your friend's code here before your first order."
+msgstr ""
+
+#: templates/account-club.php:87
+msgid "Important: the referrer can be entered only once and can never be changed or removed afterwards. Please check the code carefully before saving. If it is wrong, the store can correct it only in special cases."
+msgstr ""
+
+#: templates/account-club.php:93
+msgid "Referrer code or link"
+msgstr ""
+
+#: templates/account-club.php:95
+msgid "Save"
+msgstr ""
+
+#: templates/account-club.php:105
+msgid "Your friends"
+msgstr ""
+
+#: templates/account-club.php:110
+#: templates/account-club.php:122
+msgid "Friend"
+msgstr ""
+
+#: templates/account-club.php:112
+#: templates/account-club.php:124
+msgid "Your reward"
+msgstr ""
