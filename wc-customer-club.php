@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Customer Club for WooCommerce (باشگاه مشتریان)
  * Description:       لایه بازاریابی برای فروشگاه ووکامرس فارسی: معرفی دوستان با پاداش کیف پول (TeraWallet)، پیامک رویدادهای کیف پول و پیامک مناسبت‌ها و تولد.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Customer Club
