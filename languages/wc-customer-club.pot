@@ -943,27 +943,27 @@ msgid "Cancelled by the store."
 msgstr ""
 
 #: includes/class-wccc-settings.php:81
-#: includes/class-wccc-settings.php:647
+#: includes/class-wccc-settings.php:660
 msgid "Cashback SMS"
 msgstr ""
 
 #: includes/class-wccc-settings.php:82
-#: includes/class-wccc-settings.php:648
+#: includes/class-wccc-settings.php:661
 msgid "Referrer reward SMS"
 msgstr ""
 
 #: includes/class-wccc-settings.php:83
-#: includes/class-wccc-settings.php:649
+#: includes/class-wccc-settings.php:662
 msgid "Invited friend gift SMS"
 msgstr ""
 
 #: includes/class-wccc-settings.php:84
-#: includes/class-wccc-settings.php:650
+#: includes/class-wccc-settings.php:663
 msgid "Manual credit SMS"
 msgstr ""
 
 #: includes/class-wccc-settings.php:85
-#: includes/class-wccc-settings.php:651
+#: includes/class-wccc-settings.php:664
 msgid "First purchase: your referral code"
 msgstr ""
 
@@ -1032,7 +1032,7 @@ msgid "How long a visitor keeps the referrer's identifier in the cookie after cl
 msgstr ""
 
 #: includes/class-wccc-settings.php:257
-#: includes/class-wccc-settings.php:611
+#: includes/class-wccc-settings.php:624
 msgid "Daily referral limit"
 msgstr ""
 
@@ -1125,7 +1125,7 @@ msgid "Optional text appended to every occasion SMS, for example the opt-out lin
 msgstr ""
 
 #: includes/class-wccc-settings.php:292
-#: includes/class-wccc-settings.php:652
+#: includes/class-wccc-settings.php:665
 msgid "Send delay of the first-purchase SMS (minutes)"
 msgstr ""
 
@@ -1134,7 +1134,7 @@ msgid "How long after the customer's first order reaches the status that pays th
 msgstr ""
 
 #: includes/class-wccc-settings.php:329
-#: includes/class-wccc-settings.php:667
+#: includes/class-wccc-settings.php:680
 msgid "Occasion SMS send hour"
 msgstr ""
 
@@ -1143,7 +1143,7 @@ msgid "Hour of the day (0–23) in Tehran time at which the daily job runs."
 msgstr ""
 
 #: includes/class-wccc-settings.php:330
-#: includes/class-wccc-settings.php:668
+#: includes/class-wccc-settings.php:681
 msgid "Maximum SMS per run"
 msgstr ""
 
@@ -1159,71 +1159,67 @@ msgstr ""
 msgid "Send a test message to my mobile"
 msgstr ""
 
-#: includes/class-wccc-settings.php:424
-msgid "pattern code"
-msgstr ""
-
-#: includes/class-wccc-settings.php:426
+#: includes/class-wccc-settings.php:433
 msgid "Using a Melipayamak pattern (shared service number)?"
 msgstr ""
 
-#: includes/class-wccc-settings.php:429
-msgid "Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel the way the panel asks, and fill the text here following the same layout. The pattern looks like this — the first parameter after the code is inserted in place of {name}, the second in place of {amount} and so on, and the last parameter of your text becomes the mobile number column:"
+#: includes/class-wccc-settings.php:434
+msgid "Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel, then write the text of each message here in this form:"
 msgstr ""
 
-#: includes/class-wccc-settings.php:433
-msgid "For example, when the pattern has two parameters, your text may only use {name} and {amount}. The parameters are matched by their order, separated by semicolons, and the mobile number stands after the last one. Ask Melipayamak support for the exact wording of your pattern."
+#: includes/class-wccc-settings.php:438
+msgid "Replace %1$s with the code of your pattern in the Melipayamak panel. %2$s, %3$s and %4$s are filled in by the club before the message leaves and are passed to Melipayamak as the parameters of your pattern, in this order. Use only as many parameters as your pattern has; a pattern with two parameters takes %5$s. The ending %6$s tells the SMS plugin that this is a pattern line. Melipayamak does not accept links inside a pattern, so leave %7$s out of a pattern text."
 msgstr ""
 
-#: includes/class-wccc-settings.php:489
+#: includes/class-wccc-settings.php:502
 msgid "\"%1$s\" must be a whole number between %2$s and %3$s. The previous value was kept."
 msgstr ""
 
-#: includes/class-wccc-settings.php:515
+#: includes/class-wccc-settings.php:528
 msgid "\"%s\" must be a non-negative number. The previous value was kept."
 msgstr ""
 
-#: includes/class-wccc-settings.php:541
+#: includes/class-wccc-settings.php:554
 msgid "\"%1$s\": %2$s. The previous text was kept."
 msgstr ""
 
-#: includes/class-wccc-settings.php:566
+#: includes/class-wccc-settings.php:579
 msgid "The text cannot be empty or longer than 600 characters"
 msgstr ""
 
-#: includes/class-wccc-settings.php:581
+#: includes/class-wccc-settings.php:594
 msgid "It contains unknown variable(s): %s"
 msgstr ""
 
-#: includes/class-wccc-settings.php:605
+#: includes/class-wccc-settings.php:618
 msgid "Referrer reward"
 msgstr ""
 
-#: includes/class-wccc-settings.php:606
+#: includes/class-wccc-settings.php:619
 msgid "Invited friend's gift"
 msgstr ""
 
-#: includes/class-wccc-settings.php:607
+#: includes/class-wccc-settings.php:620
 msgid "Minimum order amount"
 msgstr ""
 
-#: includes/class-wccc-settings.php:608
+#: includes/class-wccc-settings.php:621
 msgid "Total reward cap"
 msgstr ""
 
-#: includes/class-wccc-settings.php:609
+#: includes/class-wccc-settings.php:622
 msgid "Referral validity"
 msgstr ""
 
-#: includes/class-wccc-settings.php:610
+#: includes/class-wccc-settings.php:623
 msgid "Cookie lifetime"
 msgstr ""
 
-#: includes/class-wccc-settings.php:618
+#: includes/class-wccc-settings.php:631
 msgid "The selected order status is not valid. The previous value was kept."
 msgstr ""
 
-#: includes/class-wccc-settings.php:642
+#: includes/class-wccc-settings.php:655
 msgid "The unsubscribe line cannot be longer than 100 characters. The previous text was kept."
 msgstr ""
 

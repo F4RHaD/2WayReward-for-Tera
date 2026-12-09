@@ -944,27 +944,27 @@ msgid "Cancelled by the store."
 msgstr "توسط فروشگاه لغو شد."
 
 #: includes/class-wccc-settings.php:81
-#: includes/class-wccc-settings.php:647
+#: includes/class-wccc-settings.php:660
 msgid "Cashback SMS"
 msgstr "پیامک کش‌بک خرید"
 
 #: includes/class-wccc-settings.php:82
-#: includes/class-wccc-settings.php:648
+#: includes/class-wccc-settings.php:661
 msgid "Referrer reward SMS"
 msgstr "پیامک پاداش معرف"
 
 #: includes/class-wccc-settings.php:83
-#: includes/class-wccc-settings.php:649
+#: includes/class-wccc-settings.php:662
 msgid "Invited friend gift SMS"
 msgstr "پیامک هدیه دوست دعوت‌شده"
 
 #: includes/class-wccc-settings.php:84
-#: includes/class-wccc-settings.php:650
+#: includes/class-wccc-settings.php:663
 msgid "Manual credit SMS"
 msgstr "پیامک واریز دستی"
 
 #: includes/class-wccc-settings.php:85
-#: includes/class-wccc-settings.php:651
+#: includes/class-wccc-settings.php:664
 msgid "First purchase: your referral code"
 msgstr "اولین خرید: کد معرفی شما"
 
@@ -1033,7 +1033,7 @@ msgid "How long a visitor keeps the referrer's identifier in the cookie after cl
 msgstr "مدتی که بازدیدکننده بعد از کلیک روی لینک، شناسه معرف را در کوکی مرورگر خود نگه می‌دارد."
 
 #: includes/class-wccc-settings.php:257
-#: includes/class-wccc-settings.php:611
+#: includes/class-wccc-settings.php:624
 msgid "Daily referral limit"
 msgstr "سقف معرفی روزانه"
 
@@ -1126,7 +1126,7 @@ msgid "Optional text appended to every occasion SMS, for example the opt-out lin
 msgstr "متن اختیاری که به انتهای همه پیامک‌های مناسبت اضافه می‌شود؛ مثلاً خط لغو پنل پیامک شما مانند «لغو 11»."
 
 #: includes/class-wccc-settings.php:292
-#: includes/class-wccc-settings.php:652
+#: includes/class-wccc-settings.php:665
 msgid "Send delay of the first-purchase SMS (minutes)"
 msgstr "تاخیر ارسال پیامک اولین خرید (دقیقه)"
 
@@ -1135,7 +1135,7 @@ msgid "How long after the customer's first order reaches the status that pays th
 msgstr "پیامک کد معرفی چه مدت بعد از اینکه اولین سفارش مشتری به وضعیتی می‌رسد که پاداش را می‌پردازد (به‌طور پیش‌فرض «تکمیل شده») ارسال می‌شود. پیامک همان لحظه رزرو می‌شود و فقط ارسالش به تعویق می‌افتد. ۰ یعنی بلافاصله. مثال: ۶۰ یعنی یک ساعت بعد از خرید."
 
 #: includes/class-wccc-settings.php:329
-#: includes/class-wccc-settings.php:667
+#: includes/class-wccc-settings.php:680
 msgid "Occasion SMS send hour"
 msgstr "ساعت ارسال پیامک مناسبت‌ها"
 
@@ -1144,7 +1144,7 @@ msgid "Hour of the day (0–23) in Tehran time at which the daily job runs."
 msgstr "ساعت روز (۰ تا ۲۳، به وقت تهران) که کار روزانه اجرا می‌شود."
 
 #: includes/class-wccc-settings.php:330
-#: includes/class-wccc-settings.php:668
+#: includes/class-wccc-settings.php:681
 msgid "Maximum SMS per run"
 msgstr "حداکثر پیامک در هر نوبت"
 
@@ -1160,71 +1160,67 @@ msgstr "روشن"
 msgid "Send a test message to my mobile"
 msgstr "ارسال آزمایشی به شماره من"
 
-#: includes/class-wccc-settings.php:424
-msgid "pattern code"
-msgstr "کد پترن"
-
-#: includes/class-wccc-settings.php:426
+#: includes/class-wccc-settings.php:433
 msgid "Using a Melipayamak pattern (shared service number)?"
 msgstr "از الگوی ملی‌پیامک (خط خدماتی اشتراکی) استفاده می‌کنید؟"
 
-#: includes/class-wccc-settings.php:429
-msgid "Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel the way the panel asks, and fill the text here following the same layout. The pattern looks like this — the first parameter after the code is inserted in place of {name}, the second in place of {amount} and so on, and the last parameter of your text becomes the mobile number column:"
-msgstr "ملی‌پیامک وقتی خط خدماتی اختصاصی ندارید می‌تواند از خط خدماتی اشتراکی خودش ارسال کند. برای این کار الگو (پترن) را در پنل ملی‌پیامک طبق فرم خودشان ثبت می‌کنید و متن اینجا را دقیقاً با همان چیدمان می‌نویسید. شکل الگو این‌گونه است — پارامتر اول بعد از کد، جای {name} می‌نشیند، پارامتر دوم جای {amount} و به همین ترتیب؛ و آخرین پارامتر متن شما، ستون شماره موبایل می‌شود:"
+#: includes/class-wccc-settings.php:434
+msgid "Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel, then write the text of each message here in this form:"
+msgstr "ملی‌پیامک وقتی خط خدماتی اختصاصی ندارید می‌تواند از خط خدماتی اشتراکی خودش ارسال کند. الگو را در پنل ملی‌پیامک ثبت کنید و بعد متن هر پیام را اینجا به این شکل بنویسید:"
 
-#: includes/class-wccc-settings.php:433
-msgid "For example, when the pattern has two parameters, your text may only use {name} and {amount}. The parameters are matched by their order, separated by semicolons, and the mobile number stands after the last one. Ask Melipayamak support for the exact wording of your pattern."
-msgstr "مثلاً اگر الگوی شما دو پارامتر دارد، متن اینجا فقط می‌تواند از {name} و {amount} استفاده کند. پارامترها به ترتیبِ خودشان و با جداکننده‌ی نقطه‌ویرگول تطبیق داده می‌شوند و شماره موبایل بعد از آخرین پارامتر می‌آید. برای متن دقیق الگوی خودتان از پشتیبانی ملی‌پیامک بپرسید."
+#: includes/class-wccc-settings.php:438
+msgid "Replace %1$s with the code of your pattern in the Melipayamak panel. %2$s, %3$s and %4$s are filled in by the club before the message leaves and are passed to Melipayamak as the parameters of your pattern, in this order. Use only as many parameters as your pattern has; a pattern with two parameters takes %5$s. The ending %6$s tells the SMS plugin that this is a pattern line. Melipayamak does not accept links inside a pattern, so leave %7$s out of a pattern text."
+msgstr "به‌جای %1$s کد الگوی شما در پنل ملی‌پیامک را بنویسید. %2$s، %3$s و %4$s را باشگاه قبل از ارسال پیام پر می‌کند و به‌همین ترتیب، به‌عنوان پارامترهای الگوی شما به ملی‌پیامک می‌دهد. فقط به اندازه‌ی پارامترهای الگوی خودتان پارامتر بگذارید؛ الگویی که دو پارامتر دارد به این شکل است: %5$s پایان متن (%6$s) به افزونه‌ی پیامک می‌گوید که این خط یک الگو است. ملی‌پیامک داخل الگو لینک قبول نمی‌کند؛ بنابراین %7$s را در متن الگو به کار نبرید."
 
-#: includes/class-wccc-settings.php:489
+#: includes/class-wccc-settings.php:502
 msgid "\"%1$s\" must be a whole number between %2$s and %3$s. The previous value was kept."
 msgstr "«%1$s» باید عددی صحیح بین %2$s و %3$s باشد. مقدار قبلی نگه داشته شد."
 
-#: includes/class-wccc-settings.php:515
+#: includes/class-wccc-settings.php:528
 msgid "\"%s\" must be a non-negative number. The previous value was kept."
 msgstr "«%s» باید عددی صفر یا بزرگ‌تر باشد. مقدار قبلی نگه داشته شد."
 
-#: includes/class-wccc-settings.php:541
+#: includes/class-wccc-settings.php:554
 msgid "\"%1$s\": %2$s. The previous text was kept."
 msgstr "«%1$s»: %2$s. متن قبلی نگه داشته شد."
 
-#: includes/class-wccc-settings.php:566
+#: includes/class-wccc-settings.php:579
 msgid "The text cannot be empty or longer than 600 characters"
 msgstr "متن نمی‌تواند خالی یا بیشتر از ۶۰۰ کاراکتر باشد"
 
-#: includes/class-wccc-settings.php:581
+#: includes/class-wccc-settings.php:594
 msgid "It contains unknown variable(s): %s"
 msgstr "متغیر ناشناخته دارد: %s"
 
-#: includes/class-wccc-settings.php:605
+#: includes/class-wccc-settings.php:618
 msgid "Referrer reward"
 msgstr "پاداش معرف"
 
-#: includes/class-wccc-settings.php:606
+#: includes/class-wccc-settings.php:619
 msgid "Invited friend's gift"
 msgstr "هدیه دوست دعوت‌شده"
 
-#: includes/class-wccc-settings.php:607
+#: includes/class-wccc-settings.php:620
 msgid "Minimum order amount"
 msgstr "حداقل مبلغ سفارش"
 
-#: includes/class-wccc-settings.php:608
+#: includes/class-wccc-settings.php:621
 msgid "Total reward cap"
 msgstr "سقف کل پاداش"
 
-#: includes/class-wccc-settings.php:609
+#: includes/class-wccc-settings.php:622
 msgid "Referral validity"
 msgstr "مدت اعتبار معرفی"
 
-#: includes/class-wccc-settings.php:610
+#: includes/class-wccc-settings.php:623
 msgid "Cookie lifetime"
 msgstr "مدت نگه‌داشتن کوکی"
 
-#: includes/class-wccc-settings.php:618
+#: includes/class-wccc-settings.php:631
 msgid "The selected order status is not valid. The previous value was kept."
 msgstr "وضعیت سفارش انتخاب‌شده معتبر نیست. مقدار قبلی نگه داشته شد."
 
-#: includes/class-wccc-settings.php:642
+#: includes/class-wccc-settings.php:655
 msgid "The unsubscribe line cannot be longer than 100 characters. The previous text was kept."
 msgstr "جمله لغو پیامک نمی‌تواند بیشتر از ۱۰۰ کاراکتر باشد. متن قبلی نگه داشته شد."
 

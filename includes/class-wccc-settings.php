@@ -419,18 +419,31 @@ if ( ! class_exists( 'WCCC_Settings' ) ) {
 		/**
 		 * The note between the wallet text cards and the occasion rows: how to write
 		 * a text that matches a Melipayamak "shared service number" pattern.
+		 *
+		 * Verified in the SMS plugin 7.3.3, src/Gateways/MeliPayamak.php: a line of
+		 * the form @code@value;value##shared is sent through the BaseServiceNumber
+		 * API with the values as the pattern parameters; links are refused there.
 		 */
 		public function render_pattern_note() {
-			$pattern = '@' . __( 'pattern code', 'wc-customer-club' ) . '@{name};{amount};{balance}##shared';
+			// A pattern line is typed exactly like this and is Latin only: the SMS
+			// plugin reads it as code plus parameters, so nothing in it is translated.
+			$pattern = '@patternid@{name};{amount};{balance}##shared';
+			$short   = '@patternid@{name};{amount}##shared';
 			echo '<div class="wccc-pattern-note">';
 			echo '<p class="wccc-pattern-title">' . esc_html__( 'Using a Melipayamak pattern (shared service number)?', 'wc-customer-club' ) . '</p>';
-			printf(
-				/* translators: %s: the pattern example */
-				'<p>' . esc_html__( 'Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel the way the panel asks, and fill the text here following the same layout. The pattern looks like this — the first parameter after the code is inserted in place of {name}, the second in place of {amount} and so on, and the last parameter of your text becomes the mobile number column:', 'wc-customer-club' ) . '</p>',
-				esc_html( $pattern )
-			);
+			echo '<p>' . esc_html__( 'Melipayamak can send from its own shared service number when you do not have one. Write the pattern in the Melipayamak panel, then write the text of each message here in this form:', 'wc-customer-club' ) . '</p>';
 			echo '<code class="wccc-pattern-code">' . esc_html( $pattern ) . '</code>';
-			echo '<p class="description">' . esc_html__( 'For example, when the pattern has two parameters, your text may only use {name} and {amount}. The parameters are matched by their order, separated by semicolons, and the mobile number stands after the last one. Ask Melipayamak support for the exact wording of your pattern.', 'wc-customer-club' ) . '</p>';
+			printf(
+				/* translators: 1: patternid, 2: {name}, 3: {amount}, 4: {balance}, 5: short example, 6: ##shared, 7: {referral_link} */
+				'<p class="description">' . esc_html__( 'Replace %1$s with the code of your pattern in the Melipayamak panel. %2$s, %3$s and %4$s are filled in by the club before the message leaves and are passed to Melipayamak as the parameters of your pattern, in this order. Use only as many parameters as your pattern has; a pattern with two parameters takes %5$s. The ending %6$s tells the SMS plugin that this is a pattern line. Melipayamak does not accept links inside a pattern, so leave %7$s out of a pattern text.', 'wc-customer-club' ) . '</p>',
+				'<code>patternid</code>',
+				'<code>{name}</code>',
+				'<code>{amount}</code>',
+				'<code>{balance}</code>',
+				'<code>' . esc_html( $short ) . '</code>',
+				'<code>##shared</code>',
+				'<code>{referral_link}</code>'
+			);
 			echo '</div>';
 		}
 
