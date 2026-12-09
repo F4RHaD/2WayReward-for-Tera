@@ -49,7 +49,10 @@ if ( ! class_exists( 'WCCC_Sms_Adapter' ) ) {
 		 * ------------------------------------------------------------------- */
 
 		/**
-		 * Best mobile number for sending to a user (billing phone first, then Pinova).
+		 * Best mobile number for sending to a user (billing phone first, then
+		 * Pinova, then the account name: Pinova accounts are named after the
+		 * mobile number, so the message still reaches a customer whose billing
+		 * phone was never saved).
 		 *
 		 * @param int $user_id User.
 		 * @return string 09xxxxxxxxx, or an empty string when there is none.
@@ -62,6 +65,10 @@ if ( ! class_exists( 'WCCC_Sms_Adapter' ) ) {
 			$number = WCCC_Format::normalize_mobile( get_user_meta( $user_id, 'billing_phone', true ) );
 			if ( '' === $number && WCCC_Deps::pinova() ) {
 				$number = WCCC_Format::normalize_mobile( get_user_meta( $user_id, 'pinova_mobile', true ) );
+			}
+			if ( '' === $number ) {
+				$user   = get_userdata( $user_id );
+				$number = $user ? WCCC_Format::normalize_mobile( $user->user_login ) : '';
 			}
 			if ( '' === $number ) {
 				return '';

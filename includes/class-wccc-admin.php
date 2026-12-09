@@ -1306,22 +1306,17 @@ if ( ! class_exists( 'WCCC_Admin' ) ) {
 		}
 
 		/**
-		 * Name to show for a user in the admin panel: never a raw mobile number or e-mail address.
+		 * Name to show for a user in the admin panel: the full name as soon as it
+		 * is known (the customer's profile or, from the first order on, the order
+		 * itself), and otherwise the account name — with Pinova the mobile number.
+		 * Never the empty placeholder «کاربر» that Pinova stores as a first name.
 		 *
 		 * @param \WP_User $user User.
 		 * @return string Plain text.
 		 */
 		private function user_label( $user ) {
-			$name = WCCC_Format::display_name( $user );
-			if ( '' !== $name ) {
-				return $name;
-			}
-			$login  = (string) $user->user_login;
-			$mobile = WCCC_Format::normalize_mobile( $login );
-			if ( '' !== $mobile ) {
-				return WCCC_Format::mask_mobile( $mobile );
-			}
-			return '' !== $login ? $login : (string) $user->display_name;
+			$name = WCCC_Format::full_name( $user );
+			return '' !== $name ? $name : WCCC_Format::account_label( $user );
 		}
 
 		/**

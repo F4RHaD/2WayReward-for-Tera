@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-09 23:51+0000\n"
+"PO-Revision-Date: 2026-12-09 23:52+0000\n"
 "X-Generator: wccc_build_i18n.py\n"
 "X-Domain: wc-customer-club\n"
 
@@ -196,7 +196,7 @@ msgstr ""
 
 #: includes/class-wccc-admin.php:410
 #: includes/class-wccc-admin.php:1142
-#: includes/class-wccc-admin.php:1396
+#: includes/class-wccc-admin.php:1391
 #: templates/account-club.php:111
 #: templates/account-club.php:123
 msgid "Status"
@@ -259,8 +259,8 @@ msgid "The test button sends the current text of its box, filled with sample val
 msgstr ""
 
 #: includes/class-wccc-admin.php:645
-#: includes/class-wccc-deps.php:259
-#: includes/class-wccc-deps.php:270
+#: includes/class-wccc-deps.php:411
+#: includes/class-wccc-deps.php:424
 #: templates/account-club.php:122
 msgid "Customer"
 msgstr ""
@@ -280,8 +280,8 @@ msgstr ""
 #: includes/class-wccc-admin.php:661
 #: includes/class-wccc-admin.php:797
 #: includes/class-wccc-admin.php:1057
-#: includes/class-wccc-admin.php:1495
-#: includes/class-wccc-admin.php:1567
+#: includes/class-wccc-admin.php:1490
+#: includes/class-wccc-admin.php:1562
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
@@ -367,7 +367,7 @@ msgstr ""
 
 #: includes/class-wccc-admin.php:876
 #: includes/class-wccc-admin.php:975
-#: includes/class-wccc-admin.php:1393
+#: includes/class-wccc-admin.php:1388
 msgid "Date"
 msgstr ""
 
@@ -497,7 +497,7 @@ msgid "Paid: %s"
 msgstr ""
 
 #: includes/class-wccc-admin.php:1267
-#: includes/class-wccc-admin.php:1767
+#: includes/class-wccc-admin.php:1762
 msgid "Cancel the referral"
 msgstr ""
 
@@ -506,168 +506,168 @@ msgid "%s (not paid)"
 msgstr ""
 
 #: includes/class-wccc-admin.php:1300
-#: includes/class-wccc-admin.php:1422
-#: includes/class-wccc-admin.php:1751
-#: includes/class-wccc-admin.php:1752
+#: includes/class-wccc-admin.php:1417
+#: includes/class-wccc-admin.php:1746
+#: includes/class-wccc-admin.php:1747
 msgid "Deleted account (#%s)"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1334
+#: includes/class-wccc-admin.php:1329
 msgid "Order #%s"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1385
+#: includes/class-wccc-admin.php:1380
 msgid "SMS log"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1386
+#: includes/class-wccc-admin.php:1381
 msgid "Every message of the last 30 days that was queued, sent, failed or skipped. Older rows are deleted automatically once a day."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1394
+#: includes/class-wccc-admin.php:1389
 msgid "Recipient"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1395
+#: includes/class-wccc-admin.php:1390
 msgid "Message type"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1397
-#: includes/class-wccc-admin.php:1483
+#: includes/class-wccc-admin.php:1392
+#: includes/class-wccc-admin.php:1478
 msgid "Message"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1405
+#: includes/class-wccc-admin.php:1400
 msgid "No message has been sent yet."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1455
+#: includes/class-wccc-admin.php:1450
 msgid "Queued"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1456
+#: includes/class-wccc-admin.php:1451
 msgid "Sent"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1457
+#: includes/class-wccc-admin.php:1452
 msgid "Failed"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1458
+#: includes/class-wccc-admin.php:1453
 msgid "Skipped"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1476
+#: includes/class-wccc-admin.php:1471
 msgid "Birthday SMS"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1511
-#: includes/class-wccc-admin.php:1519
+#: includes/class-wccc-admin.php:1506
+#: includes/class-wccc-admin.php:1514
 #: includes/class-wccc-rewards.php:766
 msgid "The referral was not found."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1521
+#: includes/class-wccc-admin.php:1516
 msgid "The rewards were already paid, but the wallet plugin (TeraWallet) is not active, so they cannot be taken back right now. Activate it and try again."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1525
+#: includes/class-wccc-admin.php:1520
 msgid "The referral was cancelled."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1527
+#: includes/class-wccc-admin.php:1522
 msgid "The referral could not be cancelled."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1547
+#: includes/class-wccc-admin.php:1542
 msgid "Correct a referrer (special cases)"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1548
+#: includes/class-wccc-admin.php:1543
 msgid "Customers can enter a referrer only once, before their first order, and it can never be changed on their side. Use this form only for special cases: a mistyped code, a lost cookie, a wrong entry. Everything is recorded in the referral row."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1553
+#: includes/class-wccc-admin.php:1548
 msgid "Invited friend (user id or e-mail):"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1555
+#: includes/class-wccc-admin.php:1550
 msgid "Referrer (user id, e-mail or referral code):"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1557
+#: includes/class-wccc-admin.php:1552
 msgid "Save correction"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1586
+#: includes/class-wccc-admin.php:1581
 msgid "No account was found for the invited friend. Enter a user id, an e-mail address or a referral code."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1589
+#: includes/class-wccc-admin.php:1584
 msgid "No account was found for the referrer. Enter a user id, an e-mail address or a referral code."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1607
+#: includes/class-wccc-admin.php:1602
 msgid "Corrected: the referrer of \"%1$s\" is now \"%2$s\". The old referral row was closed and the reward history stays untouched."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1619
+#: includes/class-wccc-admin.php:1614
 msgid "Recorded: the referrer of \"%1$s\" is now \"%2$s\"."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1678
+#: includes/class-wccc-admin.php:1673
 #: includes/class-wccc-referrals.php:572
 msgid "The user account could not be found."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1681
+#: includes/class-wccc-admin.php:1676
 #: includes/class-wccc-referrals.php:575
 msgid "You cannot introduce yourself."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1689
+#: includes/class-wccc-admin.php:1684
 msgid "The reward of this referral was already paid (or taken back), so the referrer can no longer be corrected. Cancel the referral first if that is really what you want."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1703
+#: includes/class-wccc-admin.php:1698
 msgid "Referrer corrected by the store."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1710
+#: includes/class-wccc-admin.php:1705
 #: includes/class-wccc-referrals.php:643
 #: includes/class-wccc-referrals.php:670
 msgid "The referral could not be saved. Please try again later."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1750
+#: includes/class-wccc-admin.php:1745
 msgid "Do you really want to cancel the referral from \"%1$s\" to \"%2$s\"? Its status is \"%3$s\"."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1755
+#: includes/class-wccc-admin.php:1750
 msgid "The rewards were already paid. Cancelling takes them back from both wallets, as far as the balances allow."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1755
+#: includes/class-wccc-admin.php:1750
 msgid "No reward has been paid yet. Cancelling only closes the referral."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1763
+#: includes/class-wccc-admin.php:1758
 msgid "Yes, cancel it"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1764
+#: includes/class-wccc-admin.php:1759
 msgid "No, go back"
 msgstr ""
 
-#: includes/class-wccc-admin.php:1814
+#: includes/class-wccc-admin.php:1809
 msgid "The daily job is scheduled; its next run is %s (Tehran time). Saving this page schedules it again for the chosen hour."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1816
+#: includes/class-wccc-admin.php:1811
 msgid "The daily job is running right now."
 msgstr ""
 
-#: includes/class-wccc-admin.php:1818
+#: includes/class-wccc-admin.php:1813
 msgid "The daily job is not scheduled at the moment. Saving this page schedules it."
 msgstr ""
 
@@ -1223,35 +1223,35 @@ msgstr ""
 msgid "The unsubscribe line cannot be longer than 100 characters. The previous text was kept."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:187
+#: includes/class-wccc-sms-adapter.php:194
 msgid "It could not be delivered within one day."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:219
+#: includes/class-wccc-sms-adapter.php:226
 msgid "The SMS plugin is not active."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:225
+#: includes/class-wccc-sms-adapter.php:232
 msgid "There is no valid mobile number or the message is empty."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:240
+#: includes/class-wccc-sms-adapter.php:247
 msgid "The SMS panel gave an unexpected answer."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:270
+#: includes/class-wccc-sms-adapter.php:277
 msgid "The user account no longer exists."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:276
+#: includes/class-wccc-sms-adapter.php:283
 msgid "No valid mobile number on the account."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:282
+#: includes/class-wccc-sms-adapter.php:289
 msgid "The user does not want SMS notifications or the message is empty."
 msgstr ""
 
-#: includes/class-wccc-sms-adapter.php:296
+#: includes/class-wccc-sms-adapter.php:303
 msgid "Unknown error."
 msgstr ""
 

@@ -227,7 +227,98 @@ if ( ! class_exists( 'WCCC_Format' ) ) {
 		}
 
 		/**
-		 * Name to greet a customer with. Never returns a mobile number or an email address.
+		 * Words that only stand in for a name and must never be shown as one.
+		 *
+		 * «کاربر» is the first name Pinova gives every customer it registers
+		 * (Pinova src/Services/UserService.php); the real name replaces it when the
+		 * customer checks out. Without this rule every Pinova customer shows up as
+		 * «کاربر» in the reports.
+		 *
+		 * @return string[] Lower-case.
+		 */
+		private static function placeholder_names() {
+			return array( 'کاربر', 'user' );
+		}
+
+		/**
+		 * Clean one name field. Empty when it is not a real name: blank, markup,
+		 * an e-mail address, a phone number or a placeholder such as «کاربر».
+		 *
+		 * @param mixed          $value Raw field value.
+		 * @param \WP_User|null  $user  Account the field belongs to (kept for clarity; order fields pass null).
+		 * @return string
+		 */
+		private static function clean_name( $value, $user = null ) {
+			$name = is_scalar( $value ) ? trim( (string) wp_strip_all_tags( (string) $value ) ) : '';
+			$name = trim( (string) preg_replace( '/\s+/u', ' ', $name ) );
+			if ( '' === $name ) {
+				return '';
+			}
+			$folded = function_exists( 'mb_strtolower' ) ? mb_strtolower( $name, 'UTF-8' ) : strtolower( $name );
+			if ( in_array( $folded, self::placeholder_names(), true ) ) {
+				return '';
+			}
+			if ( is_email( $name ) || preg_match( '/^\+?[0-9\s\-()]{8,}$/', self::latin_digits( $name ) ) ) {
+				return '';
+			}
+			return $name;
+		}
+
+		/**
+		 * Billing name on the newest order of a customer that carries a real name.
+		 *
+		 * The order is the last resort of the name logic: a customer may have
+		 * typed a name at checkout without the profile having been updated.
+		 *
+		 * @param int $user_id User.
+		 * @return array First and last name, either may be empty.
+		 */
+		private static function order_name( $user_id ) {
+			static $cache = array();
+
+			$user_id = (int) $user_id;
+			if ( array_key_exists( $user_id, $cache ) ) {
+				return $cache[ $user_id ];
+			}
+			$found = array( 'first' => '', 'last' => '' );
+			if ( $user_id && function_exists( 'wc_get_orders' ) ) {
+				$orders = wc_get_orders(
+					array(
+						'customer_id' => $user_id,
+						'limit'       => 3,
+						'type'        => 'shop_order',
+						'status'      => 'any',
+						'orderby'     => 'date',
+						'order'       => 'DESC',
+					)
+				);
+				foreach ( (array) $orders as $order ) {
+					if ( ! is_a( $order, 'WC_Order' ) ) {
+						continue;
+					}
+					$first = self::clean_name( $order->get_billing_first_name() );
+					$last  = self::clean_name( $order->get_billing_last_name() );
+					if ( '' !== $first ) {
+						$found = array(
+							'first' => $first,
+							'last'  => $last,
+						);
+						break;
+					}
+				}
+			}
+			// Only a hit is remembered: an order placed later in the same request
+			// (a checkout that completes at once) must still be found.
+			if ( '' !== $found['first'] ) {
+				$cache[ $user_id ] = $found;
+			}
+			return $found;
+		}
+
+		/**
+		 * Name to greet a customer with: the first name, or else the name shown on
+		 * the account, or else the first name on their newest order. Never a
+		 * mobile number, an e-mail address or the placeholder «کاربر».
 		 *
 		 * @param \WP_User $user User.
 		 * @return string Empty when nothing usable is known.
@@ -238,17 +329,78 @@ if ( ! class_exists( 'WCCC_Format' ) ) {
 			}
 			$candidates = array( $user->first_name, get_user_meta( $user->ID, 'billing_first_name', true ), $user->display_name );
 			foreach ( $candidates as $name ) {
-				$name = trim( (string) $name );
-				if ( '' === $name || is_email( $name ) || preg_match( '/^\+?[0-9\s-]{8,}$/', self::latin_digits( $name ) ) ) {
-					continue;
+				$name = self::clean_name( $name, $user );
+				if ( '' !== $name ) {
+					return $name;
 				}
-				return wp_strip_all_tags( $name );
 			}
-			return '';
+			return self::order_name( $user->ID )['first'];
+		}
+
+		/**
+		 * First and last name of a customer: the profile, the billing details
+		 * saved with it, and finally the newest order — so the full name shows as
+		 * soon as the customer has ordered once.
+		 *
+		 * @param \WP_User $user User.
+		 * @return string "First Last", or an empty string when no name is known.
+		 */
+		public static function full_name( $user ) {
+			if ( ! is_object( $user ) || empty( $user->ID ) ) {
+				return '';
+			}
+			$first = self::clean_name( $user->first_name, $user );
+			$last  = self::clean_name( $user->last_name, $user );
+			if ( '' === $first ) {
+				$first = self::clean_name( get_user_meta( $user->ID, 'billing_first_name', true ), $user );
+			}
+			if ( '' === $last ) {
+				$last = self::clean_name( get_user_meta( $user->ID, 'billing_last_name', true ), $user );
+			}
+			if ( '' === $first ) {
+				// The shown name may hold "first last" (Pinova writes it at checkout).
+				$shown = self::clean_name( $user->display_name, $user );
+				if ( '' !== $shown ) {
+					$words = preg_split( '/\s+/u', $shown );
+					$first = $words[0];
+					if ( '' === $last && count( $words ) > 1 ) {
+						$last = implode( ' ', array_slice( $words, 1 ) );
+					}
+				}
+			}
+			if ( '' === $first || '' === $last ) {
+				$from_order = self::order_name( $user->ID );
+				$first      = '' !== $first ? $first : $from_order['first'];
+				$last       = '' !== $last ? $last : $from_order['last'];
+			}
+			return trim( $first . ' ' . $last );
+		}
+
+		/**
+		 * What identifies a customer in the admin panel who has no name yet: the
+		 * account name. With Pinova the account name is the mobile number, shown
+		 * as 09xxxxxxxxx. Used for labelling only, never as a greeting.
+		 *
+		 * @param \WP_User $user User.
+		 * @return string
+		 */
+		public static function account_label( $user ) {
+			if ( ! is_object( $user ) || empty( $user->ID ) ) {
+				return '';
+			}
+			$login  = trim( (string) $user->user_login );
+			$mobile = self::normalize_mobile( $login );
+			if ( '' !== $mobile ) {
+				return $mobile;
+			}
+			return '' !== $login ? $login : trim( (string) $user->display_name );
 		}
 
 		/**
 		 * First name only, for lists that other customers can see.
+		 *
+		 * Never falls back to the account name: other customers must not see a
+		 * friend's mobile number.
 		 *
 		 * @param \WP_User $user User.
 		 * @return string
@@ -260,7 +412,9 @@ if ( ! class_exists( 'WCCC_Format' ) ) {
 		}
 
 		/**
-		 * Name to greet a customer with, falling back to a neutral word.
+		 * Name to greet a customer with: their real name, or else the neutral word
+		 * "Customer". Never a mobile number or an account name — nobody is greeted
+		 * with their own phone number — and never the placeholder «کاربر».
 		 *
 		 * @param \WP_User $user User.
 		 * @return string
