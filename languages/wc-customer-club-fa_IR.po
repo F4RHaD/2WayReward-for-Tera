@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 12:00+0000\n"
+"PO-Revision-Date: 2026-12-09 23:51+0000\n"
 "X-Generator: wccc_build_i18n.py\n"
 "X-Domain: wc-customer-club\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
@@ -36,15 +36,15 @@ msgstr "با این لینک خرید کنید و هدیه خوش‌آمدگوی
 
 #: includes/class-wccc-account-page.php:100
 #: includes/class-wccc-referrals.php:60
-#: includes/class-wccc-referrals.php:689
+#: includes/class-wccc-referrals.php:753
 msgid "Friend referrals are turned off at the moment."
 msgstr "معرفی دوستان در حال حاضر خاموش است."
 
-#: includes/class-wccc-account-page.php:134
+#: includes/class-wccc-account-page.php:135
 msgid "The person who introduced you is already recorded."
 msgstr "معرف شما قبلاً ثبت شده است."
 
-#: includes/class-wccc-account-page.php:149
+#: includes/class-wccc-account-page.php:164
 msgid "Completed"
 msgstr "تکمیل شده"
 
@@ -564,7 +564,7 @@ msgstr "پیامک تولد"
 
 #: includes/class-wccc-admin.php:1511
 #: includes/class-wccc-admin.php:1519
-#: includes/class-wccc-rewards.php:764
+#: includes/class-wccc-rewards.php:766
 msgid "The referral was not found."
 msgstr "این معرفی پیدا نشد."
 
@@ -617,12 +617,12 @@ msgid "Recorded: the referrer of \"%1$s\" is now \"%2$s\"."
 msgstr "ثبت شد: معرفِ «%1$s» حالا «%2$s» است."
 
 #: includes/class-wccc-admin.php:1678
-#: includes/class-wccc-referrals.php:508
+#: includes/class-wccc-referrals.php:572
 msgid "The user account could not be found."
 msgstr "حساب کاربری پیدا نشد."
 
 #: includes/class-wccc-admin.php:1681
-#: includes/class-wccc-referrals.php:511
+#: includes/class-wccc-referrals.php:575
 msgid "You cannot introduce yourself."
 msgstr "نمی‌توانید خودتان را معرفی کنید."
 
@@ -635,8 +635,8 @@ msgid "Referrer corrected by the store."
 msgstr "معرف توسط فروشگاه اصلاح شد."
 
 #: includes/class-wccc-admin.php:1710
-#: includes/class-wccc-referrals.php:579
-#: includes/class-wccc-referrals.php:606
+#: includes/class-wccc-referrals.php:643
+#: includes/class-wccc-referrals.php:670
 msgid "The referral could not be saved. Please try again later."
 msgstr "معرفی ذخیره نشد. لطفاً بعداً دوباره تلاش کنید."
 
@@ -837,109 +837,109 @@ msgstr "لغو شد"
 msgid "Reward taken back"
 msgstr "پاداش پس گرفته شد"
 
-#: includes/class-wccc-referrals.php:514
-#: includes/class-wccc-referrals.php:584
-#: includes/class-wccc-referrals.php:589
+#: includes/class-wccc-referrals.php:578
+#: includes/class-wccc-referrals.php:648
+#: includes/class-wccc-referrals.php:653
 msgid "A referrer is already recorded for this account and cannot be changed."
 msgstr "برای این حساب قبلاً معرف ثبت شده است و قابل تغییر نیست."
 
-#: includes/class-wccc-referrals.php:520
+#: includes/class-wccc-referrals.php:584
 msgid "A referrer can only be recorded before the first order. Later the store can correct it from the admin panel."
 msgstr "معرف فقط قبل از اولین سفارش قابل ثبت است. بعد از آن فقط فروشگاه می‌تواند از پنل مدیریت آن را اصلاح کند."
 
-#: includes/class-wccc-referrals.php:537
+#: includes/class-wccc-referrals.php:601
 msgid "This referrer has reached the daily referral limit. Please try again tomorrow."
 msgstr "این معرف به سقف معرفی روزانه رسیده است. لطفاً فردا دوباره تلاش کنید."
 
-#: includes/class-wccc-referrals.php:542
+#: includes/class-wccc-referrals.php:606
 msgid "The referrer and the invited friend cannot share a mobile number."
 msgstr "معرف و دوست دعوت‌شده نمی‌توانند یک شماره موبایل داشته باشند."
 
-#: includes/class-wccc-referrals.php:621
+#: includes/class-wccc-referrals.php:685
 msgid "Please log in first."
 msgstr "ابتدا وارد حساب کاربری خود شوید."
 
-#: includes/class-wccc-referrals.php:624
+#: includes/class-wccc-referrals.php:688
 msgid "A referrer is already recorded for your account and cannot be changed."
 msgstr "برای حساب شما قبلاً معرف ثبت شده است و قابل تغییر نیست."
 
-#: includes/class-wccc-referrals.php:629
+#: includes/class-wccc-referrals.php:693
 msgid "A referrer can only be entered before your first order."
 msgstr "معرف را فقط قبل از اولین سفارش می‌توان وارد کرد."
 
-#: includes/class-wccc-referrals.php:677
+#: includes/class-wccc-referrals.php:741
 msgid "Your session has expired. Please refresh the page and try again."
 msgstr "اعتبار صفحه تمام شده است. لطفاً صفحه را تازه کنید و دوباره تلاش کنید."
 
-#: includes/class-wccc-referrals.php:692
+#: includes/class-wccc-referrals.php:756
 msgid "You have tried too many times. Please wait a few minutes and try again."
 msgstr "تعداد تلاش‌ها زیاد بوده است. لطفاً چند دقیقه صبر کنید و دوباره تلاش کنید."
 
-#: includes/class-wccc-referrals.php:704
+#: includes/class-wccc-referrals.php:768
 msgid "The referrer code is not valid. Copy the code or the link exactly as you received it."
 msgstr "کد معرف معتبر نیست. کد یا لینک را دقیقاً همان‌طور که دریافت کرده‌اید کپی کنید."
 
-#: includes/class-wccc-referrals.php:708
+#: includes/class-wccc-referrals.php:772
 msgid "No referrer was found with this code. Please check it and try again."
 msgstr "معرفی با این کد پیدا نشد. لطفاً آن را بررسی کنید و دوباره تلاش کنید."
 
-#: includes/class-wccc-referrals.php:716
+#: includes/class-wccc-referrals.php:780
 msgid "Your referrer was recorded. After your first qualifying order, the gift will be added to your wallet."
 msgstr "معرف شما ثبت شد. بعد از اولین سفارش واجد شرایط، هدیه به کیف پول شما اضافه می‌شود."
 
-#: includes/class-wccc-rewards.php:222
+#: includes/class-wccc-rewards.php:224
 msgid "Not the first order of this customer; the referral-code SMS was not sent."
 msgstr "اولین سفارش این مشتری نبود؛ پیامکِ کد معرفی ارسال نشد."
 
-#: includes/class-wccc-rewards.php:491
+#: includes/class-wccc-rewards.php:493
 msgid "Cancelled: same mobile number as the referrer."
 msgstr "لغو شد: شماره موبایل با معرف یکی است."
 
-#: includes/class-wccc-rewards.php:495
+#: includes/class-wccc-rewards.php:497
 msgid "Cancelled: same order address as the referrer."
 msgstr "لغو شد: آدرس سفارش با معرف یکی است."
 
-#: includes/class-wccc-rewards.php:520
+#: includes/class-wccc-rewards.php:522
 msgid "Referrer reward skipped: total reward cap reached."
 msgstr "پاداش معرف پرداخت نشد: به سقف کل پاداش رسیده است."
 
-#: includes/class-wccc-rewards.php:540
+#: includes/class-wccc-rewards.php:542
 msgid "Referral reward: your friend's first order #%s."
 msgstr "پاداش معرفی: اولین سفارش دوست شما، شماره %s"
 
-#: includes/class-wccc-rewards.php:568
+#: includes/class-wccc-rewards.php:570
 msgid "Welcome gift for your first order #%s (friend invitation)."
 msgstr "هدیه خوش‌آمدگویی بابت اولین سفارش شما، شماره %s (دعوت دوست)."
 
-#: includes/class-wccc-rewards.php:631
+#: includes/class-wccc-rewards.php:633
 msgid "Reward taken back: order #%s was refunded or cancelled."
 msgstr "پاداش پس گرفته شد: سفارش شماره %s مرجوع یا لغو شد."
 
-#: includes/class-wccc-rewards.php:729
+#: includes/class-wccc-rewards.php:731
 msgid "referrer (wallet balance too low)"
 msgstr "معرف (موجودی کیف پول کافی نیست)"
 
-#: includes/class-wccc-rewards.php:736
+#: includes/class-wccc-rewards.php:738
 msgid "invited friend (wallet balance too low)"
 msgstr "دوست دعوت‌شده (موجودی کیف پول کافی نیست)"
 
-#: includes/class-wccc-rewards.php:742
+#: includes/class-wccc-rewards.php:744
 msgid "Not taken back: %s."
 msgstr "پس گرفته نشد: %s."
 
-#: includes/class-wccc-rewards.php:767
+#: includes/class-wccc-rewards.php:769
 msgid "This referral was already cancelled or reversed."
 msgstr "این معرفی قبلاً لغو یا برگشت داده شده است."
 
-#: includes/class-wccc-rewards.php:772
+#: includes/class-wccc-rewards.php:774
 msgid "Referral reward taken back by the store."
 msgstr "پاداش معرفی توسط فروشگاه پس گرفته شد."
 
-#: includes/class-wccc-rewards.php:773
+#: includes/class-wccc-rewards.php:775
 msgid "Cancelled by the store; rewards taken back."
 msgstr "توسط فروشگاه لغو شد؛ پاداش‌ها پس گرفته شدند."
 
-#: includes/class-wccc-rewards.php:781
+#: includes/class-wccc-rewards.php:783
 msgid "Cancelled by the store."
 msgstr "توسط فروشگاه لغو شد."
 
@@ -981,8 +981,8 @@ msgid "Issue the invitation link only after the first purchase"
 msgstr "صدور لینک دعوت فقط پس از اولین خرید"
 
 #: includes/class-wccc-settings.php:250
-msgid "When on (recommended), a customer without any real order sees a clear notice instead of the invitation link. The referrer form on the account page stays available until the first order. Protects against fake accounts that only collect rewards."
-msgstr "وقتی روشن است (پیشنهاد ما)، مشتریِ بدون سفارش واقعی به‌جای لینک دعوت، پیام روشن می‌بیند. فرم معرف در صفحه‌ی حساب تا قبل از اولین سفارش در دسترس می‌ماند. جلوی حساب‌های صوری که فقط پاداش جمع می‌کنند را می‌گیرد."
+msgid "When on (recommended), the invitation link and the referral code are issued only after one of the customer's orders reaches the status that pays the reward (by default \"Completed\"). Until then the customer sees a clear notice instead of the link; an order that is on hold or being processed does not hand out the code. The referrer form on the account page stays available until the first order. Protects against fake accounts that only collect rewards."
+msgstr "وقتی روشن است (پیشنهاد ما)، لینک معرفی و کد معرفی فقط بعد از اینکه یکی از سفارش‌های مشتری به وضعیتی برسد که پاداش را می‌پردازد (به‌طور پیش‌فرض «تکمیل شده») صادر می‌شود. تا آن زمان مشتری به‌جای لینک، پیام روشن می‌بیند؛ سفارشی که در حال بررسی یا در حال پردازش است کد معرفی نمی‌دهد. فرم معرف در صفحه‌ی حساب تا قبل از اولین سفارش در دسترس می‌ماند. جلوی حساب‌های صوری که فقط پاداش جمع می‌کنند را می‌گیرد."
 
 #: includes/class-wccc-settings.php:251
 msgid "Referrer reward (%s)"
@@ -1013,8 +1013,8 @@ msgid "Order status that pays the reward"
 msgstr "وضعیت سفارشی که پاداش را فعال می‌کند"
 
 #: includes/class-wccc-settings.php:254
-msgid "The reward is paid when the invited friend's order reaches this status."
-msgstr "وقتی سفارش دوست دعوت‌شده به این وضعیت برسد، پاداش پرداخت می‌شود."
+msgid "The reward is paid when the invited friend's order reaches this status. The same status decides when a customer receives their own invitation link and the referral-code SMS, so an order that is on hold or being processed never hands out the code."
+msgstr "وقتی سفارش دوست دعوت‌شده به این وضعیت برسد، پاداش پرداخت می‌شود. همین وضعیت تعیین می‌کند مشتری چه زمانی لینک معرفی و پیامک کد معرفی خودش را دریافت می‌کند؛ بنابراین سفارشی که در حال بررسی یا در حال پردازش است هرگز کد معرفی نمی‌دهد."
 
 #: includes/class-wccc-settings.php:255
 msgid "Referral validity (days)"
@@ -1098,8 +1098,8 @@ msgid "Sent when the store adds credit to a customer's wallet by hand."
 msgstr "وقتی فروشگاه به‌صورت دستی مبلغی به کیف پول مشتری اضافه می‌کند، ارسال می‌شود."
 
 #: includes/class-wccc-settings.php:285
-msgid "Sent once after the first completed order of a customer who has not bought before: their referral code plus both reward amounts, so they start inviting friends. Earlier statuses (processing, on-hold, …) do not send it, because the order may still run into a problem. Only sent while referral links are gated behind the first purchase."
-msgstr "یک‌بار بعد از اولین سفارشِ تکمیل‌شده‌ی مشتریِ تا آن لحظه بدون خرید ارسال می‌شود: کد معرفی او به‌همراه هر دو مبلغ پاداش، تا شروع به دعوت دوستان کند. وضعیت‌های قبلی (در حال پردازش، در انتظار و …) آن را ارسال نمی‌کنند، چون سفارش ممکن است هنوز به مشکل بخورد. فقط وقتی فرستاده می‌شود که لینک دعوت پشت گیتِ اولین خرید باشد."
+msgid "Sent once when the first order of a customer who has not bought before reaches the status that pays the reward (by default \"Completed\"): their referral code plus both reward amounts, so they start inviting friends. Earlier statuses (processing, on-hold, …) do not send it, because the order may still run into a problem. Only sent while invitation links are issued after the first purchase."
+msgstr "یک‌بار وقتی اولین سفارشِ مشتریِ تا آن لحظه بدون خرید به وضعیتی می‌رسد که پاداش را می‌پردازد (به‌طور پیش‌فرض «تکمیل شده») ارسال می‌شود: کد معرفی او به‌همراه هر دو مبلغ پاداش، تا شروع به دعوت دوستان کند. وضعیت‌های قبل از آن (در حال پردازش، در حال بررسی و …) آن را ارسال نمی‌کنند، چون سفارش ممکن است هنوز به مشکل بخورد. فقط وقتی فرستاده می‌شود که لینک‌های معرفی بعد از اولین خرید صادر شوند."
 
 #: includes/class-wccc-settings.php:286
 msgid "Occasion and birthday SMS"
@@ -1131,8 +1131,8 @@ msgid "Send delay of the first-purchase SMS (minutes)"
 msgstr "تاخیر ارسال پیامک اولین خرید (دقیقه)"
 
 #: includes/class-wccc-settings.php:292
-msgid "How long after the first order is completed the referral-code SMS is sent. The message is reserved the moment the order is completed and only its delivery waits. 0 sends it right away. Example: 60 sends it one hour after the purchase."
-msgstr "پیامک کد معرفی چه مدت بعد از تکمیل اولین سفارش ارسال می‌شود. پیامک همان لحظه‌ی تکمیل سفارش رزرو می‌شود و فقط ارسالش به تعویق می‌افتد. ۰ یعنی بلافاصله. مثال: ۶۰ یعنی یک ساعت بعد از خرید."
+msgid "How long after the customer's first order reaches the status that pays the reward (by default \"Completed\") the referral-code SMS is sent. The message is reserved at that moment and only its delivery waits. 0 sends it right away. Example: 60 sends it one hour after the purchase."
+msgstr "پیامک کد معرفی چه مدت بعد از اینکه اولین سفارش مشتری به وضعیتی می‌رسد که پاداش را می‌پردازد (به‌طور پیش‌فرض «تکمیل شده») ارسال می‌شود. پیامک همان لحظه رزرو می‌شود و فقط ارسالش به تعویق می‌افتد. ۰ یعنی بلافاصله. مثال: ۶۰ یعنی یک ساعت بعد از خرید."
 
 #: includes/class-wccc-settings.php:329
 #: includes/class-wccc-settings.php:667

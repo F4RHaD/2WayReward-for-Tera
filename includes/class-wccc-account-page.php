@@ -122,9 +122,10 @@ if ( ! class_exists( 'WCCC_Account_Page' ) ) {
 			);
 
 			// An empty link must never be a bare box: when the first-purchase gate is
-			// active, say so plainly instead of leaving the customer puzzled.
+			// active and no order has reached the reward status yet, say so plainly
+			// instead of leaving the customer puzzled. The same rule as the link itself.
 			if ( $enabled && $referrals && '' === $args['link'] ) {
-				$args['link_gated'] = (bool) WCCC_Settings::get( 'referrals', 'link_after_purchase' ) && ! WCCC_Referrals::has_qualifying_purchase( $user_id );
+				$args['link_gated'] = (bool) WCCC_Settings::get( 'referrals', 'link_after_purchase' ) && ! WCCC_Referrals::has_completed_order( $user_id );
 			}
 
 			if ( $enabled && $referrals ) {

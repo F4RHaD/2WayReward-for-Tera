@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-07 12:00+0000\n"
+"PO-Revision-Date: 2026-12-09 23:51+0000\n"
 "X-Generator: wccc_build_i18n.py\n"
 "X-Domain: wc-customer-club\n"
 
@@ -35,15 +35,15 @@ msgstr ""
 
 #: includes/class-wccc-account-page.php:100
 #: includes/class-wccc-referrals.php:60
-#: includes/class-wccc-referrals.php:689
+#: includes/class-wccc-referrals.php:753
 msgid "Friend referrals are turned off at the moment."
 msgstr ""
 
-#: includes/class-wccc-account-page.php:134
+#: includes/class-wccc-account-page.php:135
 msgid "The person who introduced you is already recorded."
 msgstr ""
 
-#: includes/class-wccc-account-page.php:149
+#: includes/class-wccc-account-page.php:164
 msgid "Completed"
 msgstr ""
 
@@ -563,7 +563,7 @@ msgstr ""
 
 #: includes/class-wccc-admin.php:1511
 #: includes/class-wccc-admin.php:1519
-#: includes/class-wccc-rewards.php:764
+#: includes/class-wccc-rewards.php:766
 msgid "The referral was not found."
 msgstr ""
 
@@ -616,12 +616,12 @@ msgid "Recorded: the referrer of \"%1$s\" is now \"%2$s\"."
 msgstr ""
 
 #: includes/class-wccc-admin.php:1678
-#: includes/class-wccc-referrals.php:508
+#: includes/class-wccc-referrals.php:572
 msgid "The user account could not be found."
 msgstr ""
 
 #: includes/class-wccc-admin.php:1681
-#: includes/class-wccc-referrals.php:511
+#: includes/class-wccc-referrals.php:575
 msgid "You cannot introduce yourself."
 msgstr ""
 
@@ -634,8 +634,8 @@ msgid "Referrer corrected by the store."
 msgstr ""
 
 #: includes/class-wccc-admin.php:1710
-#: includes/class-wccc-referrals.php:579
-#: includes/class-wccc-referrals.php:606
+#: includes/class-wccc-referrals.php:643
+#: includes/class-wccc-referrals.php:670
 msgid "The referral could not be saved. Please try again later."
 msgstr ""
 
@@ -836,109 +836,109 @@ msgstr ""
 msgid "Reward taken back"
 msgstr ""
 
-#: includes/class-wccc-referrals.php:514
-#: includes/class-wccc-referrals.php:584
-#: includes/class-wccc-referrals.php:589
+#: includes/class-wccc-referrals.php:578
+#: includes/class-wccc-referrals.php:648
+#: includes/class-wccc-referrals.php:653
 msgid "A referrer is already recorded for this account and cannot be changed."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:520
+#: includes/class-wccc-referrals.php:584
 msgid "A referrer can only be recorded before the first order. Later the store can correct it from the admin panel."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:537
+#: includes/class-wccc-referrals.php:601
 msgid "This referrer has reached the daily referral limit. Please try again tomorrow."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:542
+#: includes/class-wccc-referrals.php:606
 msgid "The referrer and the invited friend cannot share a mobile number."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:621
+#: includes/class-wccc-referrals.php:685
 msgid "Please log in first."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:624
+#: includes/class-wccc-referrals.php:688
 msgid "A referrer is already recorded for your account and cannot be changed."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:629
+#: includes/class-wccc-referrals.php:693
 msgid "A referrer can only be entered before your first order."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:677
+#: includes/class-wccc-referrals.php:741
 msgid "Your session has expired. Please refresh the page and try again."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:692
+#: includes/class-wccc-referrals.php:756
 msgid "You have tried too many times. Please wait a few minutes and try again."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:704
+#: includes/class-wccc-referrals.php:768
 msgid "The referrer code is not valid. Copy the code or the link exactly as you received it."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:708
+#: includes/class-wccc-referrals.php:772
 msgid "No referrer was found with this code. Please check it and try again."
 msgstr ""
 
-#: includes/class-wccc-referrals.php:716
+#: includes/class-wccc-referrals.php:780
 msgid "Your referrer was recorded. After your first qualifying order, the gift will be added to your wallet."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:222
+#: includes/class-wccc-rewards.php:224
 msgid "Not the first order of this customer; the referral-code SMS was not sent."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:491
+#: includes/class-wccc-rewards.php:493
 msgid "Cancelled: same mobile number as the referrer."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:495
+#: includes/class-wccc-rewards.php:497
 msgid "Cancelled: same order address as the referrer."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:520
+#: includes/class-wccc-rewards.php:522
 msgid "Referrer reward skipped: total reward cap reached."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:540
+#: includes/class-wccc-rewards.php:542
 msgid "Referral reward: your friend's first order #%s."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:568
+#: includes/class-wccc-rewards.php:570
 msgid "Welcome gift for your first order #%s (friend invitation)."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:631
+#: includes/class-wccc-rewards.php:633
 msgid "Reward taken back: order #%s was refunded or cancelled."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:729
+#: includes/class-wccc-rewards.php:731
 msgid "referrer (wallet balance too low)"
 msgstr ""
 
-#: includes/class-wccc-rewards.php:736
+#: includes/class-wccc-rewards.php:738
 msgid "invited friend (wallet balance too low)"
 msgstr ""
 
-#: includes/class-wccc-rewards.php:742
+#: includes/class-wccc-rewards.php:744
 msgid "Not taken back: %s."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:767
+#: includes/class-wccc-rewards.php:769
 msgid "This referral was already cancelled or reversed."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:772
+#: includes/class-wccc-rewards.php:774
 msgid "Referral reward taken back by the store."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:773
+#: includes/class-wccc-rewards.php:775
 msgid "Cancelled by the store; rewards taken back."
 msgstr ""
 
-#: includes/class-wccc-rewards.php:781
+#: includes/class-wccc-rewards.php:783
 msgid "Cancelled by the store."
 msgstr ""
 
@@ -980,7 +980,7 @@ msgid "Issue the invitation link only after the first purchase"
 msgstr ""
 
 #: includes/class-wccc-settings.php:250
-msgid "When on (recommended), a customer without any real order sees a clear notice instead of the invitation link. The referrer form on the account page stays available until the first order. Protects against fake accounts that only collect rewards."
+msgid "When on (recommended), the invitation link and the referral code are issued only after one of the customer's orders reaches the status that pays the reward (by default \"Completed\"). Until then the customer sees a clear notice instead of the link; an order that is on hold or being processed does not hand out the code. The referrer form on the account page stays available until the first order. Protects against fake accounts that only collect rewards."
 msgstr ""
 
 #: includes/class-wccc-settings.php:251
@@ -1012,7 +1012,7 @@ msgid "Order status that pays the reward"
 msgstr ""
 
 #: includes/class-wccc-settings.php:254
-msgid "The reward is paid when the invited friend's order reaches this status."
+msgid "The reward is paid when the invited friend's order reaches this status. The same status decides when a customer receives their own invitation link and the referral-code SMS, so an order that is on hold or being processed never hands out the code."
 msgstr ""
 
 #: includes/class-wccc-settings.php:255
@@ -1097,7 +1097,7 @@ msgid "Sent when the store adds credit to a customer's wallet by hand."
 msgstr ""
 
 #: includes/class-wccc-settings.php:285
-msgid "Sent once after the first completed order of a customer who has not bought before: their referral code plus both reward amounts, so they start inviting friends. Earlier statuses (processing, on-hold, …) do not send it, because the order may still run into a problem. Only sent while referral links are gated behind the first purchase."
+msgid "Sent once when the first order of a customer who has not bought before reaches the status that pays the reward (by default \"Completed\"): their referral code plus both reward amounts, so they start inviting friends. Earlier statuses (processing, on-hold, …) do not send it, because the order may still run into a problem. Only sent while invitation links are issued after the first purchase."
 msgstr ""
 
 #: includes/class-wccc-settings.php:286
@@ -1130,7 +1130,7 @@ msgid "Send delay of the first-purchase SMS (minutes)"
 msgstr ""
 
 #: includes/class-wccc-settings.php:292
-msgid "How long after the first order is completed the referral-code SMS is sent. The message is reserved the moment the order is completed and only its delivery waits. 0 sends it right away. Example: 60 sends it one hour after the purchase."
+msgid "How long after the customer's first order reaches the status that pays the reward (by default \"Completed\") the referral-code SMS is sent. The message is reserved at that moment and only its delivery waits. 0 sends it right away. Example: 60 sends it one hour after the purchase."
 msgstr ""
 
 #: includes/class-wccc-settings.php:329

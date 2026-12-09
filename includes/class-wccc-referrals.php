@@ -229,7 +229,8 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 
 		/**
 		 * Statuses that count as "this customer has really bought something":
-		 * everything except the three that never took a payment.
+		 * everything except the three that never took a payment. Used to close
+		 * the referrer form after the first real order.
 		 *
 		 * @return string[]
 		 */
@@ -240,6 +241,7 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 		/**
 		 * Does this customer have at least one real order (anything except
 		 * pending, failed and cancelled)? The same definition as manual_eligibility().
+		 * Not the rule for the invitation link: see has_completed_order().
 		 *
 		 * @param int $user_id User.
 		 * @return bool
@@ -262,17 +264,79 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 		}
 
 		/**
+		 * The order status that counts as a completed purchase in the club: the
+		 * status that pays the reward (shop setting, "completed" by default),
+		 * without the "wc-" prefix. The invitation link and the referral-code
+		 * SMS are issued when an order reaches this status; "on hold" and
+		 * "processing" orders are still on their way and do not count.
+		 *
+		 * @return string
+		 */
+		public static function reward_status() {
+			$status = (string) WCCC_Settings::get( 'referrals', 'reward_order_status' );
+			$status = 0 === strpos( $status, 'wc-' ) ? substr( $status, 3 ) : $status;
+			$known  = function_exists( 'wc_get_order_statuses' ) ? array_keys( wc_get_order_statuses() ) : array();
+			return ( '' !== $status && in_array( 'wc-' . $status, $known, true ) ) ? $status : 'completed';
+		}
+
+		/**
+		 * Statuses of an order that has reached the status that pays the reward:
+		 * the reward status itself, and — when the shop pays before the order is
+		 * completed (for example at "processing") — the final "completed" status,
+		 * because a completed order is already past that point. Statuses before
+		 * the reward status (pending, on-hold, …) are never in the list.
+		 *
+		 * @return string[] With the "wc-" prefix, as WooCommerce expects them.
+		 */
+		public static function rewarded_order_statuses() {
+			$status = self::reward_status();
+			$list   = array( 'wc-' . $status );
+			if ( 'completed' !== $status ) {
+				$list[] = 'wc-completed';
+			}
+			return $list;
+		}
+
+		/**
+		 * Does this customer have an order that has reached the status that
+		 * counts as a completed purchase (see reward_status())? This is the rule
+		 * behind the invitation link and the referral code: an order that is
+		 * merely on hold or being processed does not count.
+		 *
+		 * @param int $user_id User.
+		 * @return bool
+		 */
+		public static function has_completed_order( $user_id ) {
+			$user_id = absint( $user_id );
+			if ( ! $user_id || ! function_exists( 'wc_get_orders' ) ) {
+				return false;
+			}
+			$orders = wc_get_orders(
+				array(
+					'customer_id' => $user_id,
+					'limit'       => 1,
+					'return'      => 'ids',
+					'status'      => self::rewarded_order_statuses(),
+					'type'        => 'shop_order',
+				)
+			);
+			return ! empty( $orders );
+		}
+
+		/**
 		 * Referral link of a user, or an empty string when it must not be issued yet.
 		 *
-		 * The link exists only when the customer has at least one real order
-		 * (see the "issue after first purchase" setting).
+		 * While the "issue after first purchase" setting is on, the link exists
+		 * only once the customer has an order in the status that counts as a
+		 * completed purchase (default: completed), so an order that is merely on
+		 * hold or being processed never hands out the code.
 		 *
 		 * @param int  $user_id User.
 		 * @param bool $ignore_gate Skip the first-purchase gate (admin tools, SMS text).
 		 * @return string
 		 */
 		public function get_referral_link( $user_id, $ignore_gate = false ) {
-			if ( ! $ignore_gate && WCCC_Settings::get( 'referrals', 'link_after_purchase' ) && ! self::has_qualifying_purchase( $user_id ) ) {
+			if ( ! $ignore_gate && WCCC_Settings::get( 'referrals', 'link_after_purchase' ) && ! self::has_completed_order( $user_id ) ) {
 				return '';
 			}
 			$code = self::get_code( $user_id );
