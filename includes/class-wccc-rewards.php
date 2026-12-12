@@ -49,14 +49,28 @@ if ( ! class_exists( 'WCCC_Rewards' ) ) {
 		}
 
 		/**
-		 * Order status that pays the reward, without the "wc-" prefix. It is the
-		 * one status that counts as a completed purchase in the club (invitation
-		 * link, referral-code SMS and the reward itself all use it).
+		 * Order status that pays the reward, without the "wc-" prefix. This is a
+		 * payment rule only. The invitation link, the referral code and the
+		 * first-purchase SMS wait for a really completed order (wc-completed)
+		 * instead, because a paid order can still be cancelled later.
 		 *
 		 * @return string
 		 */
 		private function target_status() {
 			return WCCC_Referrals::reward_status();
+		}
+
+		/**
+		 * Does this order count as a really completed purchase? Only the final
+		 * "completed" status does: an order that merely reached the reward
+		 * status (which the shop may set to "processing") is still on its way and
+		 * can be cancelled later, so it must not issue the referral code.
+		 *
+		 * @param WC_Order $order Order.
+		 * @return bool
+		 */
+		private function is_completed( $order ) {
+			return $order->has_status( 'completed' );
 		}
 
 		/**
@@ -129,21 +143,22 @@ if ( ! class_exists( 'WCCC_Rewards' ) ) {
 		}
 
 		/**
-		 * When an order reaches the status that counts as a completed purchase
-		 * (the reward status, "completed" by default), reserve the "your referral
-		 * code" SMS for a customer who had no such order before. Earlier statuses
-		 * (processing, on-hold, …) say the order is on its way but not final
-		 * yet: a problem can still surface and the order may never complete,
-		 * so nothing is reserved before that point. The unique dedupe key
-		 * "first:{user id}" makes it a once-in-a-lifetime message per customer,
-		 * no matter how many orders follow.
+		 * When an order is really completed ("wc-completed"), reserve the
+		 * "your referral code" SMS for a customer who had no completed order
+		 * before. Earlier statuses (processing, on-hold, …) say the order is on
+		 * its way but not final yet: it can still run into a problem or be
+		 * cancelled, so nothing is reserved before that point — not even when
+		 * the reward is already paid, because a paid order can still be
+		 * cancelled later. The unique dedupe key "first:{user id}" makes it a
+		 * once-in-a-lifetime message per customer, no matter how many orders
+		 * follow.
 		 *
 		 * @param WC_Order $order Order.
 		 * @param string   $to    New status (without prefix).
 		 */
 		public function maybe_first_purchase_sms( $order, $to = '' ) {
 			$user_id = (int) $order->get_user_id();
-			if ( ! $user_id || $to !== WCCC_Referrals::reward_status() ) {
+			if ( ! $user_id || 'completed' !== $to || ! $this->is_completed( $order ) ) {
 				return;
 			}
 
@@ -194,9 +209,9 @@ if ( ! class_exists( 'WCCC_Rewards' ) ) {
 
 		/**
 		 * A reserved "first purchase" row is only delivered when the order really
-		 * was the customer's first order in the status that counts as a completed
-		 * purchase. If an earlier such order exists, the row is closed silently
-		 * (the customer knew about referrals long ago).
+		 * was the customer's first completed order. If an earlier completed order
+		 * exists, the row is closed silently (the customer knew about referrals
+		 * long ago).
 		 *
 		 * @param WCCC_Sms_Adapter $sms     SMS module.
 		 * @param int              $log_id  Reserved row.
@@ -208,14 +223,14 @@ if ( ! class_exists( 'WCCC_Rewards' ) ) {
 					'customer_id' => $user_id,
 					'limit'       => 2,
 					'return'      => 'ids',
-					'status'      => WCCC_Referrals::rewarded_order_statuses(),
+					'status'      => array( 'wc-completed' ),
 					'type'        => 'shop_order',
 					'orderby'     => 'date',
 					'order'       => 'ASC',
 				)
 			);
 			if ( count( (array) $orders ) > 1 ) {
-				// Not the first completed purchase (or a race with a parallel order):
+				// Not the first completed order (or a race with a parallel order):
 				// skip quietly.
 				$sms->update_log(
 					$log_id,

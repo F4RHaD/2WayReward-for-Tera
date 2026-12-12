@@ -113,17 +113,18 @@ if ( ! class_exists( 'WCCC_Account_Page' ) ) {
 				'show_form'    => false,
 				'form_message' => '',
 				'rewards'      => array(
-					'referrer' => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'reward_referrer' ) ),
-					'invitee'  => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'reward_invitee' ) ),
-					'minimum'  => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'min_order_amount' ) ),
-					'days'     => (int) WCCC_Settings::get( 'referrals', 'expire_days' ),
-					'status'   => $this->status_label(),
+					'referrer'    => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'reward_referrer' ) ),
+					'invitee'     => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'reward_invitee' ) ),
+					'minimum'     => WCCC_Format::price( WCCC_Settings::get( 'referrals', 'min_order_amount' ) ),
+					'days'        => (int) WCCC_Settings::get( 'referrals', 'expire_days' ),
+					'status'      => $this->status_label(),
+					'gate_status' => $this->completed_status_label(),
 				),
 			);
 
 			// An empty link must never be a bare box: when the first-purchase gate is
-			// active and no order has reached the reward status yet, say so plainly
-			// instead of leaving the customer puzzled. The same rule as the link itself.
+			// active and no order is really completed yet, say so plainly instead
+			// of leaving the customer puzzled. The same rule as the link itself.
 			if ( $enabled && $referrals && '' === $args['link'] ) {
 				$args['link_gated'] = (bool) WCCC_Settings::get( 'referrals', 'link_after_purchase' ) && ! WCCC_Referrals::has_completed_order( $user_id );
 			}
@@ -154,7 +155,9 @@ if ( ! class_exists( 'WCCC_Account_Page' ) ) {
 		}
 
 		/**
-		 * Label of the order status that pays the reward.
+		 * Label of the order status that pays the reward. The invitation link and
+		 * the referral code still wait for the really completed status; this
+		 * label only explains when the friend's reward is paid.
 		 *
 		 * @return string
 		 */
@@ -162,6 +165,17 @@ if ( ! class_exists( 'WCCC_Account_Page' ) ) {
 			$status  = (string) WCCC_Settings::get( 'referrals', 'reward_order_status' );
 			$statuses = wc_get_order_statuses();
 			return isset( $statuses[ $status ] ) ? $statuses[ $status ] : __( 'Completed', 'wc-customer-club' );
+		}
+
+		/**
+		 * Label of the really completed order status, the one that issues the
+		 * invitation link and the referral code.
+		 *
+		 * @return string
+		 */
+		private function completed_status_label() {
+			$statuses = wc_get_order_statuses();
+			return isset( $statuses['wc-completed'] ) ? $statuses['wc-completed'] : __( 'Completed', 'wc-customer-club' );
 		}
 	}
 }

@@ -53,9 +53,9 @@ defined( 'ABSPATH' ) || exit;
 				<p class="woocommerce-info wccc-gated">
 					<?php
 					printf(
-						/* translators: %s: order status that counts as a purchase */
-						esc_html__( 'Your invitation link will appear here as soon as your first order reaches the status "%s". Until then it is not issued yet. After your first purchase, come back to this page.', 'wc-customer-club' ),
-						esc_html( $rewards['status'] )
+						/* translators: %s: label of the completed order status */
+						esc_html__( 'Your invitation link will appear here as soon as your first order is completed ("%s"). Until then it is not issued yet. After your first purchase, come back to this page.', 'wc-customer-club' ),
+						esc_html( $rewards['gate_status'] )
 					);
 					?>
 				</p>

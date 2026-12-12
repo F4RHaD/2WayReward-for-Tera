@@ -264,11 +264,10 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 		}
 
 		/**
-		 * The order status that counts as a completed purchase in the club: the
-		 * status that pays the reward (shop setting, "completed" by default),
-		 * without the "wc-" prefix. The invitation link and the referral-code
-		 * SMS are issued when an order reaches this status; "on hold" and
-		 * "processing" orders are still on their way and do not count.
+		 * The order status that pays the reward, without the "wc-" prefix.
+		 * This is a payment rule only: it decides when the referral reward is
+		 * paid. It is NOT the rule for the invitation link or the referral
+		 * code — those need a really completed order (see has_completed_order()).
 		 *
 		 * @return string
 		 */
@@ -280,28 +279,12 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 		}
 
 		/**
-		 * Statuses of an order that has reached the status that pays the reward:
-		 * the reward status itself, and — when the shop pays before the order is
-		 * completed (for example at "processing") — the final "completed" status,
-		 * because a completed order is already past that point. Statuses before
-		 * the reward status (pending, on-hold, …) are never in the list.
-		 *
-		 * @return string[] With the "wc-" prefix, as WooCommerce expects them.
-		 */
-		public static function rewarded_order_statuses() {
-			$status = self::reward_status();
-			$list   = array( 'wc-' . $status );
-			if ( 'completed' !== $status ) {
-				$list[] = 'wc-completed';
-			}
-			return $list;
-		}
-
-		/**
-		 * Does this customer have an order that has reached the status that
-		 * counts as a completed purchase (see reward_status())? This is the rule
-		 * behind the invitation link and the referral code: an order that is
-		 * merely on hold or being processed does not count.
+		 * Does this customer have at least one order that is really completed
+		 * ("wc-completed")? This is the rule behind the invitation link and the
+		 * referral code: an order that is pending, on hold, being processed or
+		 * refunded does not count, no matter which status the shop pays the
+		 * reward at — a paid order can still be cancelled later, but a
+		 * completed order is final.
 		 *
 		 * @param int $user_id User.
 		 * @return bool
@@ -316,7 +299,7 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 					'customer_id' => $user_id,
 					'limit'       => 1,
 					'return'      => 'ids',
-					'status'      => self::rewarded_order_statuses(),
+					'status'      => array( 'wc-completed' ),
 					'type'        => 'shop_order',
 				)
 			);
@@ -327,9 +310,10 @@ if ( ! class_exists( 'WCCC_Referrals' ) ) {
 		 * Referral link of a user, or an empty string when it must not be issued yet.
 		 *
 		 * While the "issue after first purchase" setting is on, the link exists
-		 * only once the customer has an order in the status that counts as a
-		 * completed purchase (default: completed), so an order that is merely on
-		 * hold or being processed never hands out the code.
+		 * only once the customer has a really completed order ("wc-completed"),
+		 * so an order that is on hold, being processed or refunded never hands
+		 * out the code — not even when the shop pays the reward at an earlier
+		 * status.
 		 *
 		 * @param int  $user_id User.
 		 * @param bool $ignore_gate Skip the first-purchase gate (admin tools, SMS text).
