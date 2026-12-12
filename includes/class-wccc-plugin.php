@@ -18,7 +18,7 @@ if ( ! class_exists( 'WCCC_Plugin' ) ) {
 	 */
 	final class WCCC_Plugin {
 
-		const VERSION          = '1.1.0';
+		const VERSION          = '1.1.1';
 		// The layout of the two tables. Only a change to the tables needs a new
 		// value here; a release that leaves them alone (such as 1.1.0) keeps it.
 		const DB_VERSION       = '1.0.0';
